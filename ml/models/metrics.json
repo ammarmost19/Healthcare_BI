@@ -1,0 +1,43 @@
+{
+  "los_regressor": {
+    "rows": 10503,
+    "baseline_MAE": 0.255,
+    "MAE": 0.195,
+    "R2": 0.713
+  },
+  "los_multiday_classifier": {
+    "accuracy": 0.934,
+    "baseline_accuracy": 0.886
+  },
+  "side_effect_classifier": {
+    "rows": 8031,
+    "baseline_accuracy": 0.299,
+    "accuracy": 0.675,
+    "macro_F1": 0.579
+  },
+  "feature_columns": {
+    "los": [
+      "dept",
+      "etype",
+      "severity",
+      "complaint",
+      "allergen_cat",
+      "cond_cat",
+      "gender",
+      "insurance",
+      "state",
+      "age",
+      "n_allergies",
+      "n_conditions",
+      "n_meds",
+      "allergy_sev",
+      "month"
+    ],
+    "side_effects": [
+      "drug",
+      "category",
+      "dose",
+      "route"
+    ]
+  }
+}
