@@ -1,0 +1,2102 @@
+Encounter_ID,Patient_ID,dept,etype,los,predicted_los,predicted_multi_day
+ENC-009408,PAT-01498,allergy & immunology,outpatient,0,0.02,0
+ENC-006837,PAT-06837,pulmonology,emergency,0,0.23,0
+ENC-007308,PAT-07308,allergy & immunology,emergency,0,0.2,0
+ENC-005217,PAT-05217,emergency medicine,emergency,0,0.44,0
+ENC-003996,PAT-03996,emergency medicine,outpatient,0,0.01,0
+ENC-007290,PAT-07290,dermatology,outpatient,0,0.07,0
+ENC-003964,PAT-03964,emergency medicine,emergency,0,0.1,0
+ENC-008933,PAT-00546,emergency medicine,outpatient,0,0,0
+ENC-005247,PAT-05247,allergy & immunology,outpatient,0,0.08,0
+ENC-004756,PAT-04756,emergency medicine,emergency,0,0.25,0
+ENC-010081,PAT-03922,dermatology,outpatient,0,0,0
+ENC-006803,PAT-06803,urgent care,outpatient,0,0,0
+ENC-007030,PAT-07030,urgent care,outpatient,0,0,0
+ENC-007643,PAT-00550,emergency medicine,outpatient,0,0,0
+ENC-000357,PAT-00357,pulmonology,outpatient,0,0,0
+ENC-008617,PAT-05462,internal medicine,outpatient,0,0,0
+ENC-011598,PAT-01702,internal medicine,inpatient,0,0.45,0
+ENC-011798,PAT-05086,dermatology,outpatient,0,0,0
+ENC-011311,PAT-04295,allergy & immunology,outpatient,0,0,0
+ENC-002514,PAT-02514,pediatrics,outpatient,0,0.03,0
+ENC-003601,PAT-03601,emergency medicine,inpatient,2,3.22,1
+ENC-000272,PAT-00272,dermatology,outpatient,0,0,0
+ENC-012188,PAT-04224,urgent care,outpatient,0,0,0
+ENC-009357,PAT-06982,pediatrics,outpatient,0,0,0
+ENC-004790,PAT-04790,emergency medicine,emergency,0,0.24,0
+ENC-001018,PAT-01018,emergency medicine,inpatient,5,3.27,1
+ENC-008949,PAT-06661,emergency medicine,emergency,0,0.23,0
+ENC-004785,PAT-04785,urgent care,outpatient,0,0,0
+ENC-000729,PAT-00729,allergy & immunology,outpatient,0,0,0
+ENC-000392,PAT-00392,ophthalmology,outpatient,0,0,0
+ENC-011306,PAT-04458,urgent care,emergency,0,0.11,0
+ENC-010938,PAT-07260,dermatology,outpatient,0,0.02,0
+ENC-005114,PAT-05114,ophthalmology,outpatient,0,0,0
+ENC-001910,PAT-01910,allergy & immunology,outpatient,0,0.01,0
+ENC-002160,PAT-02160,urgent care,outpatient,0,0,0
+ENC-002572,PAT-02572,urgent care,emergency,0,0.3,0
+ENC-008532,PAT-00792,emergency medicine,emergency,1,0.26,0
+ENC-009232,PAT-00531,allergy & immunology,outpatient,0,0,0
+ENC-002143,PAT-02143,emergency medicine,outpatient,0,0,0
+ENC-004908,PAT-04908,emergency medicine,outpatient,0,0,0
+ENC-004771,PAT-04771,ophthalmology,outpatient,0,0,0
+ENC-008618,PAT-06188,allergy & immunology,outpatient,0,0.06,0
+ENC-010766,PAT-02602,dermatology,outpatient,0,0,0
+ENC-007944,PAT-03674,dermatology,outpatient,0,0,0
+ENC-003178,PAT-03178,allergy & immunology,emergency,0,0.41,0
+ENC-006009,PAT-06009,allergy & immunology,outpatient,0,0,0
+ENC-007653,PAT-01484,dermatology,emergency,0,0.08,0
+ENC-008919,PAT-02272,emergency medicine,emergency,0,0.21,0
+ENC-008439,PAT-02354,allergy & immunology,outpatient,0,0.01,0
+ENC-000785,PAT-00785,pulmonology,outpatient,0,0,0
+ENC-001291,PAT-01291,internal medicine,emergency,0,0.17,0
+ENC-003306,PAT-03306,allergy & immunology,outpatient,0,0,0
+ENC-009084,PAT-02506,allergy & immunology,emergency,0,0.22,0
+ENC-004433,PAT-04433,urgent care,outpatient,0,0.01,0
+ENC-007477,PAT-07477,internal medicine,outpatient,0,0,0
+ENC-006300,PAT-06300,pediatrics,outpatient,0,0.07,0
+ENC-011755,PAT-03638,allergy & immunology,outpatient,0,0,0
+ENC-004900,PAT-04900,allergy & immunology,outpatient,0,0,0
+ENC-005339,PAT-05339,emergency medicine,emergency,0,0.35,0
+ENC-011843,PAT-04705,allergy & immunology,outpatient,0,0,0
+ENC-002818,PAT-02818,allergy & immunology,outpatient,0,0.01,0
+ENC-012154,PAT-01261,emergency medicine,outpatient,0,0,0
+ENC-005380,PAT-05380,urgent care,outpatient,0,0,0
+ENC-005949,PAT-05949,internal medicine,outpatient,0,0,0
+ENC-011227,PAT-03053,internal medicine,outpatient,0,0.05,0
+ENC-008568,PAT-04488,allergy & immunology,outpatient,0,0,0
+ENC-000694,PAT-00694,allergy & immunology,emergency,0,0.18,0
+ENC-002925,PAT-02925,internal medicine,outpatient,0,0.01,0
+ENC-007916,PAT-05019,allergy & immunology,outpatient,0,0,0
+ENC-006882,PAT-06882,emergency medicine,emergency,1,0.32,0
+ENC-007185,PAT-07185,internal medicine,inpatient,6,3.02,1
+ENC-008203,PAT-01191,pulmonology,outpatient,0,0,0
+ENC-000843,PAT-00843,urgent care,outpatient,0,0.01,0
+ENC-008275,PAT-00869,allergy & immunology,outpatient,0,0,0
+ENC-002758,PAT-00861,allergy & immunology,outpatient,0,0,0
+ENC-009676,PAT-01044,allergy & immunology,emergency,0,0.41,0
+ENC-001785,PAT-01785,allergy & immunology,outpatient,0,0,0
+ENC-000689,PAT-00689,pulmonology,outpatient,0,0.01,0
+ENC-000493,PAT-00493,allergy & immunology,outpatient,0,0,0
+ENC-006421,PAT-06421,emergency medicine,emergency,0,0.22,0
+ENC-009279,PAT-06259,pediatrics,outpatient,0,0,0
+ENC-001779,PAT-01779,allergy & immunology,outpatient,0,0,0
+ENC-000529,PAT-00529,allergy & immunology,outpatient,0,0,0
+ENC-000469,PAT-00469,allergy & immunology,outpatient,0,0.05,0
+ENC-009335,PAT-00794,ophthalmology,outpatient,0,0.03,0
+ENC-003449,PAT-03449,allergy & immunology,emergency,1,0.2,0
+ENC-010732,PAT-00065,emergency medicine,emergency,0,0.1,0
+ENC-012192,PAT-94643,pulmonology,outpatient,0,0.01,0
+ENC-008451,PAT-05264,internal medicine,outpatient,0,0.01,0
+ENC-010325,PAT-05076,dermatology,outpatient,0,0,0
+ENC-002647,PAT-02647,emergency medicine,emergency,0,0,0
+ENC-002601,PAT-02601,emergency medicine,outpatient,0,0,0
+ENC-011522,PAT-01903,internal medicine,outpatient,0,0,0
+ENC-002071,PAT-02071,pulmonology,outpatient,0,0,0
+ENC-009221,PAT-01617,pulmonology,outpatient,0,0,0
+ENC-005897,PAT-05897,allergy & immunology,outpatient,0,0,0
+ENC-007080,PAT-07080,internal medicine,outpatient,0,0,0
+ENC-010261,PAT-05091,emergency medicine,outpatient,0,0,0
+ENC-005246,PAT-05246,allergy & immunology,emergency,0,0.5,0
+ENC-005111,PAT-05111,dermatology,outpatient,0,0,0
+ENC-009427,PAT-02224,emergency medicine,emergency,0,0.2,0
+ENC-008601,PAT-00695,allergy & immunology,outpatient,0,0,0
+ENC-003677,PAT-00691,allergy & immunology,inpatient,6,3.25,1
+ENC-000201,PAT-00201,pediatrics,outpatient,0,0,0
+ENC-011054,PAT-04415,pediatrics,outpatient,0,0,0
+ENC-011639,PAT-02998,pulmonology,outpatient,0,0,0
+ENC-006286,PAT-06286,pulmonology,emergency,0,0.07,0
+ENC-003792,PAT-03792,emergency medicine,outpatient,0,0.01,0
+ENC-010114,PAT-07179,allergy & immunology,outpatient,0,0,0
+ENC-009074,PAT-06578,emergency medicine,emergency,0,0.28,0
+ENC-005973,PAT-06570,emergency medicine,emergency,0,0.22,0
+ENC-000032,PAT-00032,emergency medicine,inpatient,4,3.98,1
+ENC-002038,PAT-02038,internal medicine,outpatient,0,0.05,0
+ENC-004224,PAT-04224,emergency medicine,outpatient,0,0,0
+ENC-007561,PAT-07561,allergy & immunology,outpatient,0,0,0
+ENC-010293,PAT-02394,allergy & immunology,outpatient,0,0.05,0
+ENC-004576,PAT-04576,dermatology,outpatient,0,0.03,0
+ENC-009453,PAT-06919,pulmonology,emergency,0,0.21,0
+ENC-008501,PAT-97173,urgent care,outpatient,0,0.14,0
+ENC-003254,PAT-03254,allergy & immunology,outpatient,0,0,0
+ENC-000762,PAT-00762,urgent care,emergency,1,0.2,0
+ENC-003265,PAT-03265,allergy & immunology,outpatient,0,0,0
+ENC-009463,PAT-03780,allergy & immunology,emergency,0,0.12,0
+ENC-009175,PAT-01642,allergy & immunology,emergency,1,0.2,0
+ENC-006992,PAT-06992,pulmonology,outpatient,0,0.03,0
+ENC-010937,PAT-01838,dermatology,outpatient,0,0.03,0
+ENC-011695,PAT-07348,pulmonology,outpatient,0,0,0
+ENC-007106,PAT-07106,internal medicine,inpatient,0,1.84,0
+ENC-007657,PAT-04303,emergency medicine,outpatient,0,0.02,0
+ENC-000576,PAT-00576,emergency medicine,emergency,0,0.31,0
+ENC-007941,PAT-02439,allergy & immunology,outpatient,0,0,0
+ENC-001105,PAT-01105,pulmonology,outpatient,0,0.01,0
+ENC-007543,PAT-07543,dermatology,outpatient,0,0,0
+ENC-001684,PAT-01684,internal medicine,emergency,0,0.19,0
+ENC-002642,PAT-02642,allergy & immunology,outpatient,0,0,0
+ENC-000297,PAT-00297,urgent care,emergency,0,0.22,0
+ENC-003681,PAT-03681,allergy & immunology,emergency,0,0.53,0
+ENC-007232,PAT-07232,urgent care,outpatient,0,0,0
+ENC-000810,PAT-00025,emergency medicine,outpatient,0,0,0
+ENC-005043,PAT-05043,emergency medicine,emergency,0,0.24,0
+ENC-000348,PAT-00348,dermatology,inpatient,6,2.87,1
+ENC-007451,PAT-07451,emergency medicine,inpatient,5,2.98,1
+ENC-001881,PAT-01881,emergency medicine,outpatient,0,0.02,0
+ENC-009765,PAT-05383,allergy & immunology,outpatient,0,0,0
+ENC-009034,PAT-07167,internal medicine,emergency,0,0.14,0
+ENC-006748,PAT-06748,internal medicine,inpatient,2,3.39,1
+ENC-004108,PAT-04108,emergency medicine,emergency,1,0.22,0
+ENC-001817,PAT-01817,emergency medicine,outpatient,0,0,0
+ENC-010207,PAT-04770,allergy & immunology,outpatient,0,0,0
+ENC-003000,PAT-03000,internal medicine,outpatient,0,0.01,0
+ENC-005883,PAT-05883,allergy & immunology,emergency,0,0.31,0
+ENC-009672,PAT-05570,allergy & immunology,outpatient,0,0,0
+ENC-010152,PAT-03656,allergy & immunology,outpatient,0,0,0
+ENC-009156,PAT-06377,allergy & immunology,inpatient,2,2.49,1
+ENC-012090,PAT-01164,allergy & immunology,inpatient,5,3.06,1
+ENC-005468,PAT-05468,allergy & immunology,outpatient,0,0,0
+ENC-006683,PAT-06683,allergy & immunology,outpatient,0,0,0
+ENC-004282,PAT-95514,emergency medicine,outpatient,0,0,0
+ENC-002614,PAT-02614,emergency medicine,emergency,0,0.09,0
+ENC-001232,PAT-01232,pulmonology,outpatient,0,0.02,0
+ENC-010057,PAT-00803,emergency medicine,outpatient,0,0.02,0
+ENC-001270,PAT-01270,urgent care,outpatient,0,0,0
+ENC-010909,PAT-91170,allergy & immunology,emergency,0,0.18,0
+ENC-007058,PAT-07058,pediatrics,outpatient,0,0,0
+ENC-006949,PAT-06949,emergency medicine,emergency,1,0.18,0
+ENC-010887,PAT-07298,allergy & immunology,emergency,0,0.22,0
+ENC-004023,PAT-96248,urgent care,outpatient,0,0.02,0
+ENC-009236,PAT-00826,urgent care,outpatient,0,0.02,0
+ENC-010613,PAT-06833,allergy & immunology,outpatient,0,0.02,0
+ENC-005574,PAT-05574,allergy & immunology,outpatient,0,0,0
+ENC-004309,PAT-04309,ophthalmology,outpatient,0,0,0
+ENC-006282,PAT-06282,allergy & immunology,outpatient,0,0,0
+ENC-006728,PAT-06728,emergency medicine,outpatient,0,0.02,0
+ENC-011614,PAT-04475,urgent care,outpatient,0,0.01,0
+ENC-001177,PAT-01177,allergy & immunology,outpatient,0,0.06,0
+ENC-002052,PAT-02052,allergy & immunology,outpatient,0,0,0
+ENC-001664,PAT-01664,emergency medicine,emergency,0,0.2,0
+ENC-002033,PAT-02033,pulmonology,emergency,0,0.37,0
+ENC-008460,PAT-05670,pediatrics,outpatient,0,0,0
+ENC-006055,PAT-06055,allergy & immunology,outpatient,0,0,0
+ENC-011519,PAT-03219,internal medicine,outpatient,0,0,0
+ENC-002591,PAT-02591,dermatology,outpatient,0,0.01,0
+ENC-006290,PAT-06290,allergy & immunology,outpatient,0,0.01,0
+ENC-007464,PAT-07464,internal medicine,outpatient,0,0,0
+ENC-005558,PAT-05558,urgent care,outpatient,0,0.02,0
+ENC-003226,PAT-03226,allergy & immunology,outpatient,0,0,0
+ENC-000317,PAT-00317,urgent care,emergency,1,0.2,0
+ENC-004082,PAT-04082,emergency medicine,outpatient,0,0,0
+ENC-010085,PAT-01985,emergency medicine,emergency,0,0.22,0
+ENC-007449,PAT-07449,allergy & immunology,outpatient,0,0,0
+ENC-009450,PAT-04703,pediatrics,outpatient,0,0,0
+ENC-001263,PAT-01263,emergency medicine,inpatient,0,1.09,1
+ENC-001261,PAT-01261,dermatology,outpatient,0,0,0
+ENC-009044,PAT-04918,internal medicine,outpatient,0,0.01,0
+ENC-009751,PAT-07026,emergency medicine,emergency,0,0.21,0
+ENC-002411,PAT-02411,allergy & immunology,outpatient,0,0,0
+ENC-003128,PAT-03128,dermatology,outpatient,0,0.01,0
+ENC-000247,PAT-00247,pulmonology,outpatient,0,0.02,0
+ENC-007105,PAT-07105,internal medicine,outpatient,0,0,0
+ENC-009124,PAT-02658,pulmonology,outpatient,0,0.01,0
+ENC-006292,PAT-06292,dermatology,outpatient,0,0,0
+ENC-008584,PAT-06211,pulmonology,outpatient,0,0.01,0
+ENC-011761,PAT-07506,emergency medicine,emergency,1,0.23,0
+ENC-003883,PAT-03883,internal medicine,outpatient,0,0.01,0
+ENC-004701,PAT-04701,urgent care,outpatient,0,0,0
+ENC-006842,PAT-06842,internal medicine,outpatient,0,0.01,0
+ENC-007402,PAT-07402,emergency medicine,emergency,0,0.04,0
+ENC-009259,PAT-06162,urgent care,outpatient,0,0.02,0
+ENC-002047,PAT-02047,internal medicine,outpatient,0,0,0
+ENC-002449,PAT-02449,allergy & immunology,outpatient,0,0,0
+ENC-011092,PAT-01044,allergy & immunology,emergency,1,0.41,0
+ENC-002915,PAT-02915,allergy & immunology,outpatient,0,0,0
+ENC-000540,PAT-00540,urgent care,outpatient,0,0,0
+ENC-002079,PAT-02079,internal medicine,outpatient,0,0.02,0
+ENC-003649,PAT-03649,emergency medicine,inpatient,5,3.27,1
+ENC-002668,PAT-02668,allergy & immunology,outpatient,0,0,0
+ENC-011562,PAT-06249,allergy & immunology,outpatient,0,0,0
+ENC-011687,PAT-05655,allergy & immunology,outpatient,0,0,0
+ENC-001561,PAT-01561,allergy & immunology,outpatient,0,0,0
+ENC-006040,PAT-06040,emergency medicine,outpatient,0,0.01,0
+ENC-001404,PAT-01404,emergency medicine,emergency,0,0.31,0
+ENC-007931,PAT-06253,urgent care,outpatient,0,0,0
+ENC-009491,PAT-00004,ophthalmology,outpatient,0,0,0
+ENC-006684,PAT-06684,allergy & immunology,outpatient,0,0,0
+ENC-011086,PAT-03984,allergy & immunology,outpatient,0,0,0
+ENC-001188,PAT-01188,emergency medicine,emergency,0,0.22,0
+ENC-010335,PAT-00082,emergency medicine,outpatient,0,0.1,0
+ENC-007275,PAT-07275,emergency medicine,outpatient,0,0.03,0
+ENC-002542,PAT-02542,emergency medicine,outpatient,0,0.01,0
+ENC-002940,PAT-02940,allergy & immunology,emergency,0,0.21,0
+ENC-003844,PAT-03844,internal medicine,outpatient,0,0,0
+ENC-004980,PAT-04980,emergency medicine,emergency,0,0.26,0
+ENC-012105,PAT-07470,emergency medicine,emergency,0,0.18,0
+ENC-008509,PAT-03136,allergy & immunology,outpatient,0,0.03,0
+ENC-002206,PAT-02206,allergy & immunology,emergency,0,0.51,0
+ENC-004219,PAT-04219,internal medicine,outpatient,0,0,0
+ENC-002335,PAT-02335,urgent care,outpatient,0,0,0
+ENC-007816,PAT-01001,internal medicine,outpatient,0,0.07,0
+ENC-009680,PAT-05133,allergy & immunology,outpatient,0,0.02,0
+ENC-008960,PAT-02160,allergy & immunology,outpatient,0,0,0
+ENC-002600,PAT-02600,allergy & immunology,outpatient,0,0.01,0
+ENC-003112,PAT-03112,internal medicine,outpatient,0,0,0
+ENC-010628,PAT-07600,allergy & immunology,outpatient,0,0,0
+ENC-000333,PAT-00333,pulmonology,outpatient,0,0,0
+ENC-009884,PAT-00598,emergency medicine,outpatient,0,0.03,0
+ENC-004406,PAT-04406,dermatology,outpatient,0,0,0
+ENC-004250,PAT-04250,allergy & immunology,outpatient,0,0.01,0
+ENC-007589,PAT-07589,emergency medicine,emergency,0,0,0
+ENC-003153,PAT-03153,ophthalmology,outpatient,0,0,0
+ENC-008360,PAT-05810,pediatrics,outpatient,0,0,0
+ENC-011930,PAT-04191,pediatrics,outpatient,0,0,0
+ENC-008336,PAT-04864,dermatology,outpatient,0,0,0
+ENC-008538,PAT-00803,allergy & immunology,inpatient,6,3.39,1
+ENC-002019,PAT-02019,allergy & immunology,outpatient,0,0,0
+ENC-003444,PAT-03444,allergy & immunology,outpatient,0,0,0
+ENC-002849,PAT-02849,pulmonology,outpatient,0,0,0
+ENC-003922,PAT-03922,allergy & immunology,outpatient,0,0.01,0
+ENC-008072,PAT-02774,allergy & immunology,outpatient,0,0.01,0
+ENC-002503,PAT-02503,emergency medicine,emergency,0,0.06,0
+ENC-000402,PAT-00402,dermatology,outpatient,0,0.01,0
+ENC-005835,PAT-05835,allergy & immunology,outpatient,0,0.17,0
+ENC-005517,PAT-05517,emergency medicine,emergency,0,0.22,0
+ENC-000698,PAT-00698,allergy & immunology,outpatient,0,0.16,0
+ENC-000688,PAT-00688,internal medicine,emergency,0,0.24,0
+ENC-007142,PAT-07142,allergy & immunology,inpatient,4,3.48,1
+ENC-005884,PAT-05884,allergy & immunology,outpatient,0,0,0
+ENC-006186,PAT-06186,internal medicine,outpatient,0,0,0
+ENC-005191,PAT-05191,allergy & immunology,inpatient,6,3.72,1
+ENC-005542,PAT-05542,emergency medicine,emergency,0,0.23,0
+ENC-010863,PAT-03427,emergency medicine,outpatient,0,0.01,0
+ENC-007584,PAT-07584,pulmonology,outpatient,0,0,0
+ENC-009989,PAT-07076,pulmonology,outpatient,0,0,0
+ENC-001006,PAT-01006,allergy & immunology,outpatient,0,0,0
+ENC-004368,PAT-04368,emergency medicine,outpatient,0,0.01,0
+ENC-007771,PAT-07596,emergency medicine,emergency,0,0.24,0
+ENC-000772,PAT-00772,allergy & immunology,inpatient,2,2.73,1
+ENC-001794,PAT-01794,dermatology,outpatient,0,0.03,0
+ENC-004359,PAT-04359,allergy & immunology,outpatient,0,0,0
+ENC-007264,PAT-07264,allergy & immunology,outpatient,0,0,0
+ENC-006184,PAT-06184,internal medicine,outpatient,0,0,0
+ENC-010021,PAT-04458,emergency medicine,emergency,0,0.32,0
+ENC-011264,PAT-00482,ophthalmology,outpatient,0,0,0
+ENC-008088,PAT-07314,emergency medicine,outpatient,0,0.04,0
+ENC-000081,PAT-00081,allergy & immunology,inpatient,4,2.77,1
+ENC-007804,PAT-00873,pulmonology,outpatient,0,0.02,0
+ENC-008605,PAT-01568,allergy & immunology,outpatient,0,0.01,0
+ENC-009866,PAT-06175,allergy & immunology,outpatient,0,0,0
+ENC-008722,PAT-00067,urgent care,outpatient,0,0,0
+ENC-009307,PAT-06235,internal medicine,outpatient,0,0,0
+ENC-004587,PAT-04587,allergy & immunology,outpatient,0,0,0
+ENC-003211,PAT-03211,allergy & immunology,outpatient,0,0,0
+ENC-007359,PAT-07359,allergy & immunology,outpatient,0,0,0
+ENC-008005,PAT-03613,emergency medicine,outpatient,0,0,0
+ENC-003034,PAT-03034,allergy & immunology,outpatient,0,0.03,0
+ENC-006692,PAT-06692,internal medicine,outpatient,0,0.01,0
+ENC-002174,PAT-02174,emergency medicine,emergency,0,0.23,0
+ENC-001102,PAT-01102,emergency medicine,outpatient,0,0.02,0
+ENC-001470,PAT-01470,allergy & immunology,outpatient,0,0.01,0
+ENC-000957,PAT-00957,pulmonology,emergency,0,0.23,0
+ENC-007552,PAT-07552,internal medicine,outpatient,0,0,0
+ENC-003360,PAT-03360,allergy & immunology,outpatient,0,0,0
+ENC-006502,PAT-06502,emergency medicine,outpatient,0,0.01,0
+ENC-002481,PAT-02481,pediatrics,outpatient,0,0,0
+ENC-004973,PAT-04973,dermatology,outpatient,0,0.07,0
+ENC-002809,PAT-02809,emergency medicine,emergency,0,0.31,0
+ENC-009097,PAT-02364,urgent care,emergency,1,0.22,0
+ENC-007098,PAT-07098,allergy & immunology,outpatient,0,0.01,0
+ENC-005844,PAT-05844,pulmonology,emergency,0,0.2,0
+ENC-000498,PAT-00498,dermatology,outpatient,0,0,0
+ENC-006442,PAT-06442,allergy & immunology,outpatient,0,0,0
+ENC-012128,PAT-00273,internal medicine,outpatient,0,0,0
+ENC-005157,PAT-05157,pediatrics,outpatient,0,0.02,0
+ENC-003830,PAT-03830,internal medicine,outpatient,0,0.02,0
+ENC-010904,PAT-00618,allergy & immunology,outpatient,0,0.03,0
+ENC-003171,PAT-03171,urgent care,outpatient,0,0.03,0
+ENC-006215,PAT-06215,dermatology,outpatient,0,0,0
+ENC-006173,PAT-06173,dermatology,outpatient,0,0.13,0
+ENC-009359,PAT-03964,emergency medicine,outpatient,0,0.04,0
+ENC-005388,PAT-05388,allergy & immunology,outpatient,0,0,0
+ENC-001508,PAT-01508,internal medicine,outpatient,0,0.03,0
+ENC-005702,PAT-05702,emergency medicine,emergency,0,0.17,0
+ENC-001383,PAT-01383,emergency medicine,emergency,1,0.24,0
+ENC-006461,PAT-06461,urgent care,outpatient,0,0,0
+ENC-009138,PAT-05815,allergy & immunology,outpatient,0,0,0
+ENC-002289,PAT-02289,internal medicine,inpatient,5,3.55,1
+ENC-005624,PAT-05624,allergy & immunology,outpatient,0,0,0
+ENC-000390,PAT-00390,allergy & immunology,outpatient,0,0.01,0
+ENC-007195,PAT-07195,urgent care,emergency,0,0.11,0
+ENC-005513,PAT-05513,allergy & immunology,inpatient,0,0.05,0
+ENC-004974,PAT-04974,allergy & immunology,outpatient,0,0.03,0
+ENC-006625,PAT-06625,allergy & immunology,outpatient,0,0,0
+ENC-003418,PAT-03418,allergy & immunology,outpatient,0,0,0
+ENC-000137,PAT-00137,internal medicine,outpatient,0,0,0
+ENC-008480,PAT-01419,urgent care,outpatient,0,0.16,0
+ENC-008997,PAT-03507,allergy & immunology,outpatient,0,0,0
+ENC-002935,PAT-02935,emergency medicine,outpatient,0,0,0
+ENC-010850,PAT-05968,internal medicine,outpatient,0,0,0
+ENC-010315,PAT-05244,allergy & immunology,inpatient,6,3.5,1
+ENC-000551,PAT-00551,allergy & immunology,outpatient,0,0,0
+ENC-002439,PAT-02439,allergy & immunology,outpatient,0,0,0
+ENC-007491,PAT-07491,emergency medicine,inpatient,1,1.75,1
+ENC-002562,PAT-02562,emergency medicine,emergency,0,0.21,0
+ENC-001121,PAT-01121,pulmonology,outpatient,0,0.01,0
+ENC-010401,PAT-01415,allergy & immunology,outpatient,0,0,0
+ENC-007811,PAT-04914,urgent care,emergency,0,0.24,0
+ENC-001918,PAT-01918,pediatrics,outpatient,0,0,0
+ENC-002366,PAT-02366,allergy & immunology,outpatient,0,0,0
+ENC-000465,PAT-00465,emergency medicine,outpatient,0,0,0
+ENC-008873,PAT-95470,emergency medicine,emergency,0,0.23,0
+ENC-010891,PAT-06776,pulmonology,outpatient,0,0.02,0
+ENC-006694,PAT-06694,urgent care,outpatient,0,0,0
+ENC-001606,PAT-01606,allergy & immunology,inpatient,5,3.2,1
+ENC-008824,PAT-00520,pulmonology,outpatient,0,0,0
+ENC-011477,PAT-01761,urgent care,outpatient,0,0,0
+ENC-009438,PAT-06268,allergy & immunology,outpatient,0,0.01,0
+ENC-008839,PAT-01376,internal medicine,outpatient,0,0.01,0
+ENC-007188,PAT-07188,pulmonology,emergency,0,0.2,0
+ENC-000780,PAT-00780,urgent care,emergency,0,0.21,0
+ENC-006851,PAT-06851,emergency medicine,emergency,0,0.2,0
+ENC-011015,PAT-02003,allergy & immunology,outpatient,0,0,0
+ENC-003473,PAT-03473,allergy & immunology,outpatient,0,0.01,0
+ENC-005353,PAT-05353,allergy & immunology,outpatient,0,0,0
+ENC-007774,PAT-02889,pediatrics,emergency,1,0.22,0
+ENC-004924,PAT-04924,internal medicine,emergency,1,0.28,0
+ENC-007625,PAT-05470,emergency medicine,outpatient,0,0.05,0
+ENC-005264,PAT-05264,emergency medicine,emergency,0,0.23,0
+ENC-010274,PAT-04135,urgent care,outpatient,0,0,0
+ENC-009353,PAT-07561,internal medicine,outpatient,0,0,0
+ENC-008865,PAT-04810,allergy & immunology,outpatient,0,0,0
+ENC-006007,PAT-06007,allergy & immunology,emergency,0,0.66,0
+ENC-010906,PAT-05148,emergency medicine,emergency,0,0.38,0
+ENC-005195,PAT-05195,internal medicine,emergency,1,0.24,0
+ENC-006369,PAT-06369,allergy & immunology,outpatient,0,0,0
+ENC-003295,PAT-03295,internal medicine,emergency,0,0.08,0
+ENC-008141,PAT-02779,allergy & immunology,emergency,0,0.2,0
+ENC-011893,PAT-06353,urgent care,outpatient,0,0.01,0
+ENC-000740,PAT-00740,pediatrics,outpatient,0,0,0
+ENC-008663,PAT-06356,allergy & immunology,outpatient,0,0,0
+ENC-002533,PAT-02533,internal medicine,outpatient,0,0.02,0
+ENC-010106,PAT-00219,pulmonology,outpatient,0,0,0
+ENC-003451,PAT-03451,emergency medicine,emergency,0,0.31,0
+ENC-004799,PAT-04799,pulmonology,outpatient,0,0.02,0
+ENC-010496,PAT-01044,emergency medicine,outpatient,0,0,0
+ENC-010859,PAT-03790,emergency medicine,outpatient,0,0.03,0
+ENC-009333,PAT-05169,dermatology,outpatient,0,0,0
+ENC-006996,PAT-06996,allergy & immunology,inpatient,1,3.54,1
+ENC-008512,PAT-02888,allergy & immunology,outpatient,0,0,0
+ENC-005576,PAT-05576,pediatrics,outpatient,0,0.01,0
+ENC-004942,PAT-04942,urgent care,outpatient,0,0.04,0
+ENC-000672,PAT-00672,urgent care,emergency,0,0.09,0
+ENC-003013,PAT-03013,emergency medicine,emergency,1,0.29,0
+ENC-008153,PAT-06375,ophthalmology,outpatient,0,0,0
+ENC-006700,PAT-06700,allergy & immunology,outpatient,0,0,0
+ENC-011493,PAT-04181,emergency medicine,inpatient,6,3.97,1
+ENC-002438,PAT-02438,emergency medicine,outpatient,0,0,0
+ENC-004996,PAT-04996,urgent care,emergency,1,0.29,0
+ENC-000530,PAT-00530,allergy & immunology,outpatient,0,0.01,0
+ENC-011750,PAT-05944,urgent care,outpatient,0,0.02,0
+ENC-001376,PAT-01376,internal medicine,outpatient,0,0.01,0
+ENC-003205,PAT-03205,internal medicine,outpatient,0,0,0
+ENC-001086,PAT-01086,emergency medicine,outpatient,0,0,0
+ENC-001391,PAT-01391,ophthalmology,outpatient,0,0,0
+ENC-007729,PAT-00843,internal medicine,outpatient,0,0.01,0
+ENC-000806,PAT-00806,pediatrics,outpatient,0,0,0
+ENC-009635,PAT-05091,allergy & immunology,outpatient,0,0,0
+ENC-012102,PAT-02597,emergency medicine,outpatient,0,0.02,0
+ENC-008190,PAT-04939,allergy & immunology,outpatient,0,0.01,0
+ENC-003904,PAT-03904,allergy & immunology,outpatient,0,0,0
+ENC-010595,PAT-06542,pulmonology,emergency,0,0.18,0
+ENC-001799,PAT-01799,allergy & immunology,emergency,0,0.33,0
+ENC-010160,PAT-00032,dermatology,outpatient,0,0.01,0
+ENC-010930,PAT-04257,dermatology,outpatient,0,0.02,0
+ENC-011313,PAT-01303,dermatology,outpatient,0,0,0
+ENC-007219,PAT-07219,urgent care,outpatient,0,0,0
+ENC-006977,PAT-06977,pulmonology,outpatient,0,0,0
+ENC-002564,PAT-02564,emergency medicine,outpatient,0,0,0
+ENC-004036,PAT-04036,allergy & immunology,outpatient,0,0,0
+ENC-009508,PAT-00788,dermatology,outpatient,0,0,0
+ENC-006020,PAT-06020,dermatology,outpatient,0,0.01,0
+ENC-011193,PAT-02469,allergy & immunology,outpatient,0,0,0
+ENC-011199,PAT-05476,emergency medicine,emergency,0,0.24,0
+ENC-008922,PAT-06333,allergy & immunology,outpatient,0,0,0
+ENC-005194,PAT-05194,urgent care,outpatient,0,0,0
+ENC-010411,PAT-03540,urgent care,outpatient,0,0.01,0
+ENC-000182,PAT-00182,dermatology,outpatient,0,0.01,0
+ENC-000155,PAT-00155,emergency medicine,outpatient,0,0.02,0
+ENC-008806,PAT-06976,pediatrics,outpatient,0,0,0
+ENC-003684,PAT-03684,urgent care,emergency,0,0.28,0
+ENC-001272,PAT-01272,urgent care,outpatient,0,0.02,0
+ENC-002399,PAT-02399,allergy & immunology,outpatient,0,0.07,0
+ENC-011027,PAT-03491,emergency medicine,outpatient,0,0,0
+ENC-009291,PAT-04518,urgent care,emergency,0,0.21,0
+ENC-001617,PAT-01617,internal medicine,emergency,0,0.2,0
+ENC-011958,PAT-02191,urgent care,emergency,0,0.26,0
+ENC-004903,PAT-04903,emergency medicine,emergency,0,0.1,0
+ENC-005728,PAT-05728,allergy & immunology,outpatient,0,0.01,0
+ENC-003057,PAT-03057,allergy & immunology,outpatient,0,0,0
+ENC-004189,PAT-92031,emergency medicine,emergency,0,0.29,0
+ENC-000321,PAT-00321,internal medicine,outpatient,0,0,0
+ENC-001325,PAT-01325,pediatrics,outpatient,0,0,0
+ENC-007857,PAT-04863,emergency medicine,outpatient,0,0.02,0
+ENC-011570,PAT-03647,dermatology,outpatient,0,0,0
+ENC-004848,PAT-04848,pulmonology,emergency,0,0.22,0
+ENC-002982,PAT-02982,ophthalmology,outpatient,0,0,0
+ENC-010366,PAT-05719,internal medicine,outpatient,0,0,0
+ENC-003675,PAT-03675,allergy & immunology,emergency,1,0.6,0
+ENC-006873,PAT-06873,emergency medicine,inpatient,5,2.12,1
+ENC-001557,PAT-01557,urgent care,outpatient,0,0,0
+ENC-011290,PAT-03497,emergency medicine,emergency,0,0.11,0
+ENC-010216,PAT-06211,emergency medicine,emergency,0,0.21,0
+ENC-001643,PAT-01643,emergency medicine,outpatient,0,0,0
+ENC-000619,PAT-00619,allergy & immunology,outpatient,0,0,0
+ENC-007527,PAT-07527,pediatrics,outpatient,0,0.02,0
+ENC-005113,PAT-05113,internal medicine,outpatient,0,0.03,0
+ENC-009778,PAT-01941,pediatrics,emergency,1,0.2,0
+ENC-002484,PAT-99614,allergy & immunology,outpatient,0,0,0
+ENC-006419,PAT-06419,emergency medicine,outpatient,0,0.06,0
+ENC-010590,PAT-04582,internal medicine,outpatient,0,0.01,0
+ENC-010080,PAT-00156,allergy & immunology,outpatient,0,0.04,0
+ENC-005791,PAT-05791,urgent care,outpatient,0,0.02,0
+ENC-006324,PAT-06324,allergy & immunology,emergency,0,0.22,0
+ENC-003665,PAT-03665,emergency medicine,inpatient,1,3.19,1
+ENC-004078,PAT-04078,allergy & immunology,outpatient,0,0,0
+ENC-001288,PAT-01288,pediatrics,outpatient,0,0,0
+ENC-007467,PAT-97852,allergy & immunology,outpatient,0,0,0
+ENC-001572,PAT-01572,allergy & immunology,outpatient,0,0.02,0
+ENC-008958,PAT-05133,allergy & immunology,outpatient,0,0.02,0
+ENC-010382,PAT-06933,allergy & immunology,outpatient,0,0.01,0
+ENC-006621,PAT-06621,emergency medicine,outpatient,0,0.02,0
+ENC-005232,PAT-05232,emergency medicine,outpatient,0,0,0
+ENC-010536,PAT-05068,allergy & immunology,outpatient,0,0,0
+ENC-004951,PAT-04951,urgent care,emergency,1,0.2,0
+ENC-005724,PAT-05724,allergy & immunology,outpatient,0,0,0
+ENC-004866,PAT-04866,allergy & immunology,emergency,0,0.17,0
+ENC-007805,PAT-01670,allergy & immunology,outpatient,0,0,0
+ENC-000344,PAT-00344,emergency medicine,emergency,0,0.49,0
+ENC-002480,PAT-02480,pediatrics,outpatient,0,0,0
+ENC-009003,PAT-01587,emergency medicine,emergency,0,0.35,0
+ENC-008817,PAT-04078,urgent care,outpatient,0,0,0
+ENC-001654,PAT-01654,allergy & immunology,outpatient,0,0,0
+ENC-011942,PAT-01052,urgent care,emergency,0,0.29,0
+ENC-000476,PAT-00476,urgent care,emergency,0,0.22,0
+ENC-009364,PAT-00050,allergy & immunology,outpatient,0,0,0
+ENC-009931,PAT-05484,emergency medicine,outpatient,0,0,0
+ENC-001636,PAT-01636,allergy & immunology,outpatient,0,0,0
+ENC-000662,PAT-00662,allergy & immunology,outpatient,0,0,0
+ENC-009056,PAT-05892,emergency medicine,emergency,0,0.25,0
+ENC-002506,PAT-02506,internal medicine,outpatient,0,0,0
+ENC-003466,PAT-03466,allergy & immunology,outpatient,0,0,0
+ENC-009212,PAT-04034,pediatrics,emergency,0,0.2,0
+ENC-007070,PAT-07070,internal medicine,outpatient,0,0,0
+ENC-003395,PAT-03395,emergency medicine,emergency,1,0.22,0
+ENC-008102,PAT-02953,dermatology,outpatient,0,0.01,0
+ENC-001620,PAT-01620,allergy & immunology,outpatient,0,0.03,0
+ENC-009691,PAT-01389,emergency medicine,outpatient,0,0,0
+ENC-008445,PAT-01523,emergency medicine,emergency,0,0.28,0
+ENC-001433,PAT-01433,pediatrics,outpatient,0,0.1,0
+ENC-011123,PAT-03795,allergy & immunology,outpatient,0,0,0
+ENC-007851,PAT-05452,dermatology,outpatient,0,0.01,0
+ENC-011739,PAT-07229,emergency medicine,inpatient,2,3.24,1
+ENC-007372,PAT-07372,emergency medicine,outpatient,0,0,0
+ENC-000312,PAT-00312,allergy & immunology,outpatient,0,0,0
+ENC-006492,PAT-06492,internal medicine,outpatient,0,0,0
+ENC-001142,PAT-01142,allergy & immunology,outpatient,0,0,0
+ENC-012142,PAT-07257,dermatology,outpatient,0,0,0
+ENC-001619,PAT-01619,urgent care,emergency,1,0.22,0
+ENC-009356,PAT-05315,urgent care,outpatient,0,0,0
+ENC-003110,PAT-03110,internal medicine,outpatient,0,0,0
+ENC-003419,PAT-03419,emergency medicine,emergency,0,0.25,0
+ENC-010870,PAT-04162,emergency medicine,emergency,0,0.23,0
+ENC-003860,PAT-03860,allergy & immunology,outpatient,0,0.01,0
+ENC-001916,PAT-01916,dermatology,outpatient,0,0.01,0
+ENC-008430,PAT-00210,allergy & immunology,outpatient,0,0,0
+ENC-008719,PAT-04255,pulmonology,outpatient,0,0,0
+ENC-000246,PAT-00246,internal medicine,outpatient,0,0,0
+ENC-003591,PAT-03591,ophthalmology,outpatient,0,0,0
+ENC-003144,PAT-03144,pulmonology,emergency,0,0.24,0
+ENC-004831,PAT-04831,pulmonology,outpatient,0,0.01,0
+ENC-008339,PAT-01975,emergency medicine,emergency,0,0.3,0
+ENC-011238,PAT-00095,internal medicine,inpatient,1,3.59,1
+ENC-012045,PAT-06217,dermatology,outpatient,0,0,0
+ENC-003559,PAT-03559,dermatology,outpatient,0,0.01,0
+ENC-004377,PAT-00183,pulmonology,outpatient,0,0,0
+ENC-003892,PAT-03892,allergy & immunology,outpatient,0,0,0
+ENC-001804,PAT-01804,pulmonology,outpatient,0,0.01,0
+ENC-009351,PAT-06893,dermatology,inpatient,5,3.32,1
+ENC-003073,PAT-03073,emergency medicine,emergency,1,0.27,0
+ENC-000633,PAT-00633,allergy & immunology,outpatient,0,0.12,0
+ENC-000803,PAT-00803,emergency medicine,emergency,1,0.2,0
+ENC-006846,PAT-06846,ophthalmology,outpatient,0,0,0
+ENC-006569,PAT-06569,pulmonology,outpatient,0,0,0
+ENC-004286,PAT-04286,emergency medicine,emergency,1,0.2,0
+ENC-008678,PAT-07061,dermatology,outpatient,0,0,0
+ENC-004340,PAT-04340,emergency medicine,outpatient,0,0,0
+ENC-012179,PAT-07071,emergency medicine,outpatient,0,0.02,0
+ENC-010754,PAT-07317,urgent care,emergency,0,0.26,0
+ENC-003414,PAT-91854,ophthalmology,outpatient,0,0,0
+ENC-007587,PAT-07587,emergency medicine,inpatient,0,1.96,1
+ENC-007339,PAT-07339,internal medicine,outpatient,0,0.03,0
+ENC-001096,PAT-01096,urgent care,emergency,0,0.3,0
+ENC-000713,PAT-00713,emergency medicine,outpatient,0,0,0
+ENC-003480,PAT-03480,emergency medicine,emergency,0,0.26,0
+ENC-005648,PAT-05648,ophthalmology,outpatient,0,0,0
+ENC-002884,PAT-02884,allergy & immunology,outpatient,0,0.01,0
+ENC-012080,PAT-06145,pulmonology,outpatient,0,0,0
+ENC-001827,PAT-01827,dermatology,outpatient,0,0,0
+ENC-004100,PAT-04100,pediatrics,outpatient,0,0.01,0
+ENC-009386,PAT-07261,pulmonology,outpatient,0,0,0
+ENC-004393,PAT-04393,pulmonology,emergency,1,0.17,0
+ENC-005550,PAT-05550,urgent care,emergency,0,0.27,0
+ENC-008690,PAT-06410,pulmonology,emergency,0,0.18,0
+ENC-008193,PAT-03177,pulmonology,outpatient,0,0,0
+ENC-002611,PAT-02611,internal medicine,inpatient,4,3.7,1
+ENC-004789,PAT-04789,urgent care,emergency,0,0.2,0
+ENC-001726,PAT-01726,emergency medicine,outpatient,0,0.02,0
+ENC-000429,PAT-00429,emergency medicine,outpatient,0,0.01,0
+ENC-002671,PAT-02671,emergency medicine,emergency,0,0.22,0
+ENC-000596,PAT-00596,allergy & immunology,outpatient,0,0.01,0
+ENC-005463,PAT-05463,urgent care,outpatient,0,0,0
+ENC-004164,PAT-04164,pulmonology,emergency,0,0.08,0
+ENC-009860,PAT-06354,emergency medicine,outpatient,0,0.01,0
+ENC-006022,PAT-06022,internal medicine,outpatient,0,0,0
+ENC-010347,PAT-05275,internal medicine,outpatient,0,0,0
+ENC-007234,PAT-07234,dermatology,emergency,0,0.33,0
+ENC-007865,PAT-06038,allergy & immunology,outpatient,0,0,0
+ENC-004088,PAT-04088,allergy & immunology,outpatient,0,0,0
+ENC-005159,PAT-05159,allergy & immunology,outpatient,0,0,0
+ENC-000150,PAT-99518,emergency medicine,emergency,1,0.2,0
+ENC-005975,PAT-05975,internal medicine,emergency,0,0.09,0
+ENC-001044,PAT-01044,emergency medicine,emergency,0,0.25,0
+ENC-000976,PAT-00976,dermatology,outpatient,0,0.03,0
+ENC-011349,PAT-07510,emergency medicine,outpatient,0,0.03,0
+ENC-011795,PAT-03859,emergency medicine,outpatient,0,0.02,0
+ENC-010817,PAT-03507,urgent care,outpatient,0,0,0
+ENC-005959,PAT-05959,pediatrics,outpatient,0,0.04,0
+ENC-007282,PAT-07282,emergency medicine,inpatient,5,2.54,1
+ENC-002000,PAT-02000,urgent care,outpatient,0,0.01,0
+ENC-007421,PAT-07421,dermatology,outpatient,0,0,0
+ENC-007148,PAT-07148,dermatology,outpatient,0,0,0
+ENC-007436,PAT-07436,urgent care,outpatient,0,0.18,0
+ENC-006124,PAT-06124,allergy & immunology,inpatient,2,3.22,1
+ENC-005493,PAT-05493,internal medicine,outpatient,0,0,0
+ENC-004395,PAT-04395,emergency medicine,outpatient,0,0.03,0
+ENC-004624,PAT-04624,internal medicine,outpatient,0,0.01,0
+ENC-004828,PAT-04828,urgent care,outpatient,0,0,0
+ENC-010997,PAT-07261,emergency medicine,inpatient,1,3.78,1
+ENC-003366,PAT-03366,urgent care,emergency,0,0.21,0
+ENC-001639,PAT-01639,emergency medicine,outpatient,0,0.04,0
+ENC-001559,PAT-01559,allergy & immunology,emergency,0,0.25,0
+ENC-001576,PAT-01576,emergency medicine,emergency,1,0.3,0
+ENC-005097,PAT-05097,urgent care,emergency,0,0.31,0
+ENC-005069,PAT-05069,allergy & immunology,emergency,0,0.12,0
+ENC-009425,PAT-00400,allergy & immunology,outpatient,0,0.01,0
+ENC-004878,PAT-04878,allergy & immunology,outpatient,0,0,0
+ENC-001479,PAT-01479,allergy & immunology,outpatient,0,0,0
+ENC-006133,PAT-06133,internal medicine,emergency,0,0.03,0
+ENC-002295,PAT-02295,internal medicine,emergency,1,0.44,0
+ENC-008418,PAT-00762,emergency medicine,emergency,0,0.39,0
+ENC-005105,PAT-05105,allergy & immunology,outpatient,0,0,0
+ENC-005077,PAT-05077,allergy & immunology,outpatient,0,0.03,0
+ENC-005040,PAT-05040,pulmonology,emergency,0,0.09,0
+ENC-006806,PAT-06806,urgent care,outpatient,0,0,0
+ENC-009242,PAT-06273,pulmonology,emergency,1,0.24,0
+ENC-010311,PAT-04215,urgent care,outpatient,0,0.07,0
+ENC-006923,PAT-06923,urgent care,outpatient,0,0,0
+ENC-006391,PAT-06391,allergy & immunology,outpatient,0,0,0
+ENC-000695,PAT-00695,allergy & immunology,outpatient,0,0,0
+ENC-000940,PAT-98348,internal medicine,outpatient,0,0,0
+ENC-007255,PAT-07255,urgent care,emergency,0,0.23,0
+ENC-004419,PAT-04419,urgent care,outpatient,0,0.05,0
+ENC-008533,PAT-06239,urgent care,emergency,0,0.25,0
+ENC-011660,PAT-04641,pulmonology,outpatient,0,0.01,0
+ENC-009383,PAT-04479,urgent care,outpatient,0,0,0
+ENC-009728,PAT-07416,allergy & immunology,outpatient,0,0.02,0
+ENC-002655,PAT-02655,pulmonology,emergency,0,0.24,0
+ENC-001519,PAT-01519,pulmonology,emergency,0,0.24,0
+ENC-007590,PAT-07590,allergy & immunology,outpatient,0,0.01,0
+ENC-006352,PAT-06352,ophthalmology,outpatient,0,0,0
+ENC-000921,PAT-00921,allergy & immunology,outpatient,0,0.03,0
+ENC-007057,PAT-07057,emergency medicine,emergency,0,0.27,0
+ENC-001280,PAT-01280,pulmonology,outpatient,0,0.06,0
+ENC-006776,PAT-06776,pulmonology,emergency,0,0.16,0
+ENC-004470,PAT-04470,pediatrics,outpatient,0,0.01,0
+ENC-007825,PAT-06965,emergency medicine,emergency,0,0.14,0
+ENC-012150,PAT-03682,emergency medicine,outpatient,0,0,0
+ENC-010546,PAT-03388,urgent care,outpatient,0,0,0
+ENC-002005,PAT-02005,emergency medicine,outpatient,0,0.03,0
+ENC-008518,PAT-05690,internal medicine,outpatient,0,0,0
+ENC-003724,PAT-03724,emergency medicine,outpatient,0,0,0
+ENC-004315,PAT-04315,pediatrics,emergency,0,0.19,0
+ENC-010483,PAT-05658,urgent care,outpatient,0,0,0
+ENC-007270,PAT-07270,pediatrics,outpatient,0,0.02,0
+ENC-001260,PAT-01260,allergy & immunology,outpatient,0,0,0
+ENC-003995,PAT-03995,emergency medicine,outpatient,0,0,0
+ENC-008673,PAT-01517,pediatrics,outpatient,0,0,0
+ENC-010103,PAT-04960,allergy & immunology,outpatient,0,0,0
+ENC-011783,PAT-06729,emergency medicine,inpatient,3,3.78,1
+ENC-001256,PAT-01256,allergy & immunology,outpatient,0,0,0
+ENC-007501,PAT-07501,allergy & immunology,outpatient,0,0.03,0
+ENC-003931,PAT-03931,allergy & immunology,outpatient,0,0,0
+ENC-000106,PAT-00106,dermatology,outpatient,0,0.03,0
+ENC-011702,PAT-04084,emergency medicine,emergency,0,0.14,0
+ENC-003653,PAT-03653,urgent care,outpatient,0,0.01,0
+ENC-007972,PAT-02140,dermatology,outpatient,0,0.15,0
+ENC-012138,PAT-04171,allergy & immunology,outpatient,0,0,0
+ENC-003514,PAT-03514,pediatrics,outpatient,0,0.01,0
+ENC-009142,PAT-00720,urgent care,emergency,0,0.24,0
+ENC-009394,PAT-00678,internal medicine,outpatient,0,0,0
+ENC-005749,PAT-05749,pulmonology,emergency,1,0.19,0
+ENC-011470,PAT-05920,dermatology,outpatient,0,0,0
+ENC-006388,PAT-06388,pulmonology,outpatient,0,0.01,0
+ENC-001318,PAT-01318,allergy & immunology,outpatient,0,0.01,0
+ENC-003671,PAT-03671,allergy & immunology,outpatient,0,0,0
+ENC-008928,PAT-06619,ophthalmology,outpatient,0,0,0
+ENC-008503,PAT-05177,allergy & immunology,outpatient,0,0,0
+ENC-011656,PAT-00887,allergy & immunology,outpatient,0,0.04,0
+ENC-005020,PAT-05020,emergency medicine,emergency,0,0.27,0
+ENC-009763,PAT-04601,emergency medicine,emergency,1,0.31,0
+ENC-010208,PAT-00465,emergency medicine,emergency,0,0.26,0
+ENC-008658,PAT-06607,internal medicine,outpatient,0,0.05,0
+ENC-002333,PAT-02333,dermatology,outpatient,0,0,0
+ENC-003292,PAT-03292,allergy & immunology,outpatient,0,0,0
+ENC-003888,PAT-03888,allergy & immunology,emergency,0,0.23,0
+ENC-000415,PAT-00415,allergy & immunology,outpatient,0,0,0
+ENC-004825,PAT-04825,allergy & immunology,outpatient,0,0,0
+ENC-007023,PAT-07023,allergy & immunology,outpatient,0,0.02,0
+ENC-008174,PAT-01476,allergy & immunology,outpatient,0,0,0
+ENC-000585,PAT-00585,dermatology,inpatient,6,2.87,1
+ENC-009286,PAT-02535,ophthalmology,outpatient,0,0,0
+ENC-007422,PAT-07422,allergy & immunology,inpatient,3,3.33,1
+ENC-006241,PAT-06241,emergency medicine,outpatient,0,0,0
+ENC-007456,PAT-07456,urgent care,outpatient,0,0,0
+ENC-010946,PAT-01247,allergy & immunology,outpatient,0,0,0
+ENC-007784,PAT-07257,urgent care,emergency,1,0.2,0
+ENC-007974,PAT-05369,dermatology,outpatient,0,0.06,0
+ENC-004484,PAT-04484,allergy & immunology,outpatient,0,0,0
+ENC-003959,PAT-03959,urgent care,emergency,0,0.16,0
+ENC-006675,PAT-06675,urgent care,outpatient,0,0,0
+ENC-002091,PAT-02091,ophthalmology,outpatient,0,0.01,0
+ENC-007347,PAT-07347,urgent care,outpatient,0,0,0
+ENC-003638,PAT-03638,emergency medicine,emergency,0,0.29,0
+ENC-007616,PAT-07387,allergy & immunology,outpatient,0,0,0
+ENC-008739,PAT-06320,urgent care,outpatient,0,0,0
+ENC-008896,PAT-03028,emergency medicine,outpatient,0,0.02,0
+ENC-009029,PAT-02591,allergy & immunology,outpatient,0,0.02,0
+ENC-002136,PAT-02136,allergy & immunology,outpatient,0,0,0
+ENC-007860,PAT-03636,allergy & immunology,inpatient,6,3.1,1
+ENC-001816,PAT-01816,allergy & immunology,outpatient,0,0.02,0
+ENC-008424,PAT-04361,urgent care,emergency,0,0.19,0
+ENC-010674,PAT-02903,emergency medicine,emergency,0,0.19,0
+ENC-003794,PAT-03794,dermatology,outpatient,0,0.01,0
+ENC-001222,PAT-01222,urgent care,outpatient,0,0,0
+ENC-005394,PAT-05394,allergy & immunology,outpatient,0,0,0
+ENC-010344,PAT-03671,allergy & immunology,outpatient,0,0,0
+ENC-005692,PAT-05692,allergy & immunology,outpatient,0,0.01,0
+ENC-008864,PAT-05929,allergy & immunology,outpatient,0,0,0
+ENC-002407,PAT-00098,allergy & immunology,outpatient,0,0,0
+ENC-003234,PAT-03234,emergency medicine,outpatient,0,0,0
+ENC-003798,PAT-03798,allergy & immunology,outpatient,0,0,0
+ENC-004994,PAT-04994,allergy & immunology,outpatient,0,0,0
+ENC-002120,PAT-02120,emergency medicine,emergency,0,0.27,0
+ENC-004131,PAT-04131,internal medicine,outpatient,0,0,0
+ENC-001035,PAT-01035,pulmonology,outpatient,0,0.01,0
+ENC-007936,PAT-03126,allergy & immunology,outpatient,0,0,0
+ENC-006812,PAT-06812,emergency medicine,emergency,0,0.12,0
+ENC-002719,PAT-02719,emergency medicine,emergency,3,0.15,0
+ENC-010318,PAT-90935,allergy & immunology,outpatient,0,0,0
+ENC-008556,PAT-05676,emergency medicine,emergency,1,0.28,0
+ENC-010304,PAT-07172,allergy & immunology,outpatient,0,0.02,0
+ENC-006885,PAT-06885,allergy & immunology,outpatient,0,0,0
+ENC-009873,PAT-01823,allergy & immunology,outpatient,0,0,0
+ENC-002898,PAT-02898,emergency medicine,emergency,1,0.4,0
+ENC-010833,PAT-04224,urgent care,emergency,1,0.2,0
+ENC-006071,PAT-06071,allergy & immunology,outpatient,0,0.03,0
+ENC-010843,PAT-01873,internal medicine,outpatient,0,0.02,0
+ENC-010107,PAT-00009,emergency medicine,emergency,0,0.21,0
+ENC-001843,PAT-01843,pediatrics,outpatient,0,0,0
+ENC-002429,PAT-02429,allergy & immunology,outpatient,0,0,0
+ENC-010371,PAT-06461,allergy & immunology,outpatient,0,0.03,0
+ENC-008456,PAT-06965,allergy & immunology,outpatient,0,0,0
+ENC-000567,PAT-00567,urgent care,outpatient,0,0,0
+ENC-008621,PAT-01912,urgent care,emergency,1,0.19,0
+ENC-010464,PAT-05029,emergency medicine,outpatient,0,0,0
+ENC-011916,PAT-05431,allergy & immunology,outpatient,0,0.02,0
+ENC-001929,PAT-01929,allergy & immunology,outpatient,0,0,0
+ENC-004702,PAT-04702,urgent care,outpatient,0,0,0
+ENC-004800,PAT-04800,dermatology,outpatient,0,0,0
+ENC-000613,PAT-00613,urgent care,emergency,0,0.05,0
+ENC-002775,PAT-02775,internal medicine,outpatient,0,0,0
+ENC-009068,PAT-02685,urgent care,emergency,0,0.19,0
+ENC-004600,PAT-04600,dermatology,outpatient,0,0,0
+ENC-004822,PAT-04822,dermatology,outpatient,0,0.03,0
+ENC-001565,PAT-01565,pulmonology,outpatient,0,0.01,0
+ENC-000383,PAT-00383,emergency medicine,emergency,1,0.22,0
+ENC-002431,PAT-02431,internal medicine,outpatient,0,0.02,0
+ENC-002980,PAT-02980,emergency medicine,outpatient,0,0,0
+ENC-009633,PAT-04303,allergy & immunology,outpatient,0,0,0
+ENC-001650,PAT-01650,emergency medicine,outpatient,0,0,0
+ENC-008290,PAT-00978,allergy & immunology,outpatient,0,0.01,0
+ENC-008892,PAT-05221,emergency medicine,outpatient,0,0.01,0
+ENC-010789,PAT-02908,allergy & immunology,outpatient,0,0,0
+ENC-002941,PAT-02941,urgent care,outpatient,0,0.02,0
+ENC-001973,PAT-01973,allergy & immunology,inpatient,5,3.36,1
+ENC-000951,PAT-00951,allergy & immunology,emergency,0,0.22,0
+ENC-005096,PAT-05096,urgent care,outpatient,0,0,0
+ENC-011513,PAT-02410,allergy & immunology,outpatient,0,0,0
+ENC-004537,PAT-04537,emergency medicine,outpatient,0,0.04,0
+ENC-008677,PAT-04939,emergency medicine,outpatient,0,0.01,0
+ENC-010660,PAT-05891,pediatrics,outpatient,0,0,0
+ENC-004930,PAT-04930,allergy & immunology,emergency,0,0.43,0
+ENC-007707,PAT-03763,allergy & immunology,outpatient,0,0,0
+ENC-006119,PAT-06119,emergency medicine,outpatient,0,0.01,0
+ENC-000971,PAT-00971,pulmonology,outpatient,0,0,0
+ENC-004130,PAT-04130,dermatology,outpatient,0,0,0
+ENC-002881,PAT-02881,emergency medicine,emergency,0,0.1,0
+ENC-001446,PAT-01446,allergy & immunology,outpatient,0,0,0
+ENC-011130,PAT-07549,urgent care,outpatient,0,0.01,0
+ENC-006743,PAT-06743,internal medicine,outpatient,0,0,0
+ENC-005400,PAT-05400,emergency medicine,outpatient,0,0.02,0
+ENC-007479,PAT-07479,allergy & immunology,outpatient,0,0,0
+ENC-008534,PAT-02323,emergency medicine,emergency,0,0.21,0
+ENC-001052,PAT-01052,allergy & immunology,outpatient,0,0.01,0
+ENC-003381,PAT-03381,allergy & immunology,emergency,0,0.2,0
+ENC-006927,PAT-06927,allergy & immunology,emergency,0,0.38,0
+ENC-006396,PAT-06396,allergy & immunology,outpatient,0,0.01,0
+ENC-002099,PAT-02099,allergy & immunology,outpatient,0,0.01,0
+ENC-009324,PAT-02639,allergy & immunology,inpatient,5,3.05,1
+ENC-009128,PAT-07440,allergy & immunology,outpatient,0,0.01,0
+ENC-010731,PAT-03128,emergency medicine,outpatient,0,1.05,0
+ENC-009792,PAT-04684,dermatology,outpatient,0,0,0
+ENC-000395,PAT-00395,urgent care,emergency,0,0.09,0
+ENC-001075,PAT-01075,emergency medicine,outpatient,0,0,0
+ENC-010648,PAT-00328,pulmonology,outpatient,0,0,0
+ENC-011414,PAT-06860,emergency medicine,emergency,0,0.26,0
+ENC-011574,PAT-03516,allergy & immunology,outpatient,0,0,0
+ENC-008152,PAT-07170,emergency medicine,emergency,1,0.2,0
+ENC-000056,PAT-00056,urgent care,outpatient,0,0,0
+ENC-003907,PAT-03907,internal medicine,outpatient,0,0.06,0
+ENC-001865,PAT-01865,emergency medicine,outpatient,0,0.02,0
+ENC-010316,PAT-06863,internal medicine,outpatient,0,0.01,0
+ENC-007712,PAT-06316,allergy & immunology,outpatient,0,0.02,0
+ENC-008771,PAT-02723,urgent care,outpatient,0,0,0
+ENC-006115,PAT-06115,urgent care,outpatient,0,0,0
+ENC-001551,PAT-01551,allergy & immunology,outpatient,0,0,0
+ENC-001081,PAT-01081,emergency medicine,emergency,0,0.2,0
+ENC-009807,PAT-06334,emergency medicine,outpatient,0,0.02,0
+ENC-011800,PAT-05244,urgent care,outpatient,0,0.01,0
+ENC-010979,PAT-04023,urgent care,outpatient,0,0.08,0
+ENC-003616,PAT-90412,emergency medicine,emergency,0,0.2,0
+ENC-003417,PAT-03417,internal medicine,outpatient,0,0.11,0
+ENC-006218,PAT-06218,allergy & immunology,outpatient,0,0.02,0
+ENC-002726,PAT-02726,dermatology,outpatient,0,0,0
+ENC-005402,PAT-05402,emergency medicine,emergency,0,0.25,0
+ENC-005504,PAT-05504,dermatology,outpatient,0,0,0
+ENC-010093,PAT-01615,emergency medicine,emergency,0,0.34,0
+ENC-011963,PAT-03786,emergency medicine,emergency,1,0.17,0
+ENC-005345,PAT-05345,emergency medicine,outpatient,0,0,0
+ENC-002488,PAT-02488,pediatrics,outpatient,0,0.01,0
+ENC-008893,PAT-03367,allergy & immunology,outpatient,0,0.04,0
+ENC-011965,PAT-00089,pediatrics,outpatient,0,0.01,0
+ENC-011675,PAT-00097,emergency medicine,emergency,0,0.19,0
+ENC-008935,PAT-04600,pediatrics,outpatient,0,0,0
+ENC-011374,PAT-03473,allergy & immunology,outpatient,0,0.01,0
+ENC-004875,PAT-04875,emergency medicine,outpatient,0,0,0
+ENC-006701,PAT-06701,allergy & immunology,outpatient,0,0,0
+ENC-002780,PAT-02780,emergency medicine,emergency,0,0.42,0
+ENC-003065,PAT-03065,pulmonology,outpatient,0,0.02,0
+ENC-002864,PAT-02864,allergy & immunology,outpatient,0,0.03,0
+ENC-001879,PAT-01879,internal medicine,outpatient,0,0.01,0
+ENC-006605,PAT-06605,urgent care,outpatient,0,0,0
+ENC-000936,PAT-00936,emergency medicine,emergency,1,0.12,0
+ENC-009208,PAT-06036,dermatology,outpatient,0,0.01,0
+ENC-007326,PAT-07326,emergency medicine,outpatient,0,0,0
+ENC-004939,PAT-04939,dermatology,outpatient,0,0.02,0
+ENC-000563,PAT-00563,pediatrics,outpatient,0,0,0
+ENC-011605,PAT-02230,allergy & immunology,emergency,1,0.46,0
+ENC-001005,PAT-01005,dermatology,inpatient,5,2.94,1
+ENC-001173,PAT-01173,dermatology,outpatient,0,0,0
+ENC-008182,PAT-06604,allergy & immunology,outpatient,0,0,0
+ENC-011466,PAT-04893,allergy & immunology,outpatient,0,0,0
+ENC-011546,PAT-02693,allergy & immunology,outpatient,0,0,0
+ENC-008222,PAT-06173,urgent care,outpatient,0,0.03,0
+ENC-000923,PAT-00923,pulmonology,outpatient,0,0.02,0
+ENC-001368,PAT-01368,allergy & immunology,inpatient,4,2.54,1
+ENC-006682,PAT-06682,dermatology,outpatient,0,0,0
+ENC-008014,PAT-02319,urgent care,emergency,1,0.23,0
+ENC-005569,PAT-05569,pulmonology,emergency,1,0.21,0
+ENC-009993,PAT-03856,emergency medicine,emergency,1,0.11,0
+ENC-011050,PAT-04764,emergency medicine,inpatient,2,2.59,1
+ENC-005155,PAT-05155,urgent care,outpatient,0,0,0
+ENC-001861,PAT-01861,pulmonology,outpatient,0,0.02,0
+ENC-002327,PAT-02327,allergy & immunology,outpatient,0,0,0
+ENC-001563,PAT-01563,emergency medicine,inpatient,3,3.45,1
+ENC-010159,PAT-02465,dermatology,outpatient,0,0.13,0
+ENC-008183,PAT-01847,emergency medicine,outpatient,1,0,0
+ENC-000178,PAT-00178,dermatology,outpatient,0,0,0
+ENC-006468,PAT-06468,allergy & immunology,inpatient,2,3.25,1
+ENC-004857,PAT-04857,pulmonology,outpatient,0,0.01,0
+ENC-012146,PAT-04980,emergency medicine,emergency,0,0.27,0
+ENC-008281,PAT-01817,urgent care,outpatient,0,0,0
+ENC-007342,PAT-07342,pediatrics,outpatient,0,0.02,0
+ENC-011256,PAT-05200,urgent care,emergency,0,0.24,0
+ENC-008590,PAT-06910,allergy & immunology,outpatient,0,0,0
+ENC-011025,PAT-06604,emergency medicine,outpatient,0,0,0
+ENC-007026,PAT-07026,pediatrics,outpatient,0,0,0
+ENC-007965,PAT-03584,pulmonology,inpatient,1,0.23,0
+ENC-003520,PAT-03520,emergency medicine,outpatient,0,0.03,0
+ENC-005682,PAT-05682,internal medicine,outpatient,0,0,0
+ENC-000673,PAT-00673,internal medicine,outpatient,0,0.02,0
+ENC-001658,PAT-01658,emergency medicine,outpatient,0,0.01,0
+ENC-006128,PAT-06128,allergy & immunology,outpatient,0,0,0
+ENC-004564,PAT-04564,allergy & immunology,outpatient,0,0,0
+ENC-005622,PAT-05622,internal medicine,inpatient,5,3.83,1
+ENC-006808,PAT-06808,allergy & immunology,inpatient,0,0,0
+ENC-003182,PAT-03182,emergency medicine,emergency,1,0.3,0
+ENC-007382,PAT-07382,allergy & immunology,outpatient,0,0.01,0
+ENC-003833,PAT-03833,emergency medicine,outpatient,0,0,0
+ENC-007179,PAT-07179,internal medicine,outpatient,0,0.01,0
+ENC-009904,PAT-04274,allergy & immunology,outpatient,0,0,0
+ENC-011636,PAT-07266,allergy & immunology,outpatient,0,0,0
+ENC-002320,PAT-02320,emergency medicine,emergency,0,0.2,0
+ENC-009599,PAT-04756,allergy & immunology,outpatient,0,0,0
+ENC-005691,PAT-05691,allergy & immunology,outpatient,0,0,0
+ENC-007602,PAT-07552,emergency medicine,emergency,1,0.1,0
+ENC-006681,PAT-06681,internal medicine,outpatient,0,0,0
+ENC-009180,PAT-06018,dermatology,outpatient,0,0.15,0
+ENC-007713,PAT-05816,emergency medicine,emergency,0,0.21,0
+ENC-011087,PAT-01519,allergy & immunology,inpatient,5,3.33,1
+ENC-003488,PAT-03488,emergency medicine,emergency,0,0.33,0
+ENC-008567,PAT-05888,pulmonology,emergency,1,0.31,0
+ENC-009123,PAT-01235,internal medicine,outpatient,0,0,0
+ENC-006875,PAT-06875,emergency medicine,inpatient,3,3.45,1
+ENC-002093,PAT-02093,urgent care,emergency,1,0.23,0
+ENC-009917,PAT-04924,allergy & immunology,outpatient,0,0.02,0
+ENC-005068,PAT-05068,allergy & immunology,outpatient,0,0,0
+ENC-001590,PAT-01590,internal medicine,outpatient,0,0,0
+ENC-001388,PAT-01388,emergency medicine,emergency,1,0.27,0
+ENC-008755,PAT-00938,allergy & immunology,outpatient,0,0.01,0
+ENC-003968,PAT-03968,allergy & immunology,emergency,1,0.43,0
+ENC-004058,PAT-04058,allergy & immunology,outpatient,0,0,0
+ENC-010723,PAT-01005,internal medicine,outpatient,0,0.01,0
+ENC-006860,PAT-06860,pulmonology,outpatient,0,0.04,0
+ENC-000044,PAT-00044,emergency medicine,emergency,0,0.43,0
+ENC-009710,PAT-02592,pediatrics,outpatient,0,0.01,0
+ENC-008772,PAT-04215,urgent care,emergency,0,0.24,0
+ENC-003972,PAT-03972,allergy & immunology,outpatient,0,0,0
+ENC-005891,PAT-05891,allergy & immunology,outpatient,0,0,0
+ENC-012084,PAT-00493,allergy & immunology,outpatient,0,0,0
+ENC-009969,PAT-00894,emergency medicine,emergency,0,0.05,0
+ENC-002002,PAT-02002,allergy & immunology,outpatient,0,0,0
+ENC-009706,PAT-06932,allergy & immunology,outpatient,0,0.02,0
+ENC-011471,PAT-02366,emergency medicine,outpatient,0,0.03,0
+ENC-005244,PAT-05244,allergy & immunology,outpatient,0,0,0
+ENC-007408,PAT-07408,emergency medicine,inpatient,4,3.66,1
+ENC-001113,PAT-01113,allergy & immunology,outpatient,0,0,0
+ENC-001103,PAT-01103,emergency medicine,emergency,0,0.3,0
+ENC-007345,PAT-07345,pediatrics,outpatient,0,0,0
+ENC-003284,PAT-03284,allergy & immunology,outpatient,0,0,0
+ENC-007679,PAT-06400,emergency medicine,emergency,0,0.51,0
+ENC-004910,PAT-04910,emergency medicine,emergency,1,0.22,0
+ENC-010193,PAT-02991,allergy & immunology,emergency,1,0.11,0
+ENC-003846,PAT-03846,pulmonology,outpatient,0,0,0
+ENC-003367,PAT-03367,dermatology,outpatient,0,0.05,0
+ENC-006654,PAT-06654,allergy & immunology,outpatient,0,0,0
+ENC-002561,PAT-02561,emergency medicine,emergency,0,0.23,0
+ENC-005563,PAT-05563,allergy & immunology,outpatient,0,0,0
+ENC-011877,PAT-07067,dermatology,outpatient,0,0,0
+ENC-009387,PAT-03790,emergency medicine,outpatient,0,0.08,0
+ENC-007139,PAT-07139,allergy & immunology,outpatient,0,0.02,0
+ENC-006863,PAT-06863,emergency medicine,emergency,0,0.36,0
+ENC-006285,PAT-06285,urgent care,emergency,0,0.22,0
+ENC-005787,PAT-05787,urgent care,outpatient,0,0,0
+ENC-008903,PAT-01650,allergy & immunology,emergency,0,0.6,0
+ENC-002348,PAT-02348,internal medicine,outpatient,0,0,0
+ENC-011547,PAT-05906,pulmonology,outpatient,0,0.01,0
+ENC-008872,PAT-06948,allergy & immunology,outpatient,0,0.02,0
+ENC-004709,PAT-04709,emergency medicine,outpatient,0,0,0
+ENC-011824,PAT-03922,allergy & immunology,outpatient,0,0,0
+ENC-007603,PAT-07587,emergency medicine,outpatient,0,0,0
+ENC-006477,PAT-06477,emergency medicine,emergency,0,0.37,0
+ENC-001719,PAT-01719,allergy & immunology,outpatient,0,0,0
+ENC-003479,PAT-03479,internal medicine,outpatient,0,0.07,0
+ENC-000716,PAT-00716,ophthalmology,outpatient,0,0,0
+ENC-000067,PAT-00067,urgent care,outpatient,0,0,0
+ENC-006258,PAT-06258,urgent care,emergency,1,0.22,0
+ENC-007717,PAT-05787,emergency medicine,outpatient,0,0,0
+ENC-009685,PAT-03496,emergency medicine,emergency,1,0.28,0
+ENC-001982,PAT-01982,allergy & immunology,inpatient,3,3.24,1
+ENC-004113,PAT-04113,pediatrics,outpatient,0,0,0
+ENC-006540,PAT-06540,allergy & immunology,outpatient,0,0,0
+ENC-005778,PAT-05778,internal medicine,outpatient,0,0,0
+ENC-000684,PAT-00684,allergy & immunology,outpatient,0,0,0
+ENC-007957,PAT-06669,allergy & immunology,emergency,0,0.21,0
+ENC-002220,PAT-02220,pediatrics,outpatient,0,0.01,0
+ENC-008807,PAT-06977,allergy & immunology,outpatient,0,0,0
+ENC-003029,PAT-03029,allergy & immunology,outpatient,0,0.01,0
+ENC-006584,PAT-06584,emergency medicine,inpatient,2,4,1
+ENC-011254,PAT-07282,allergy & immunology,outpatient,0,0,0
+ENC-004541,PAT-04541,urgent care,emergency,1,0.22,0
+ENC-012092,PAT-06151,internal medicine,outpatient,0,0,0
+ENC-010275,PAT-01649,emergency medicine,emergency,0,0.33,0
+ENC-006897,PAT-06897,allergy & immunology,outpatient,0,0.01,0
+ENC-003175,PAT-03175,urgent care,emergency,0,0.28,0
+ENC-006230,PAT-06230,allergy & immunology,outpatient,0,0.05,0
+ENC-011371,PAT-06782,emergency medicine,emergency,0,0.38,0
+ENC-006866,PAT-06866,allergy & immunology,outpatient,0,0,0
+ENC-010592,PAT-05847,pediatrics,outpatient,0,0,0
+ENC-000198,PAT-00198,dermatology,outpatient,0,0.11,0
+ENC-010406,PAT-05917,internal medicine,outpatient,0,0.01,0
+ENC-003248,PAT-03248,internal medicine,outpatient,0,0.02,0
+ENC-010847,PAT-00397,internal medicine,inpatient,2,3.62,1
+ENC-011385,PAT-04825,emergency medicine,emergency,0,0.27,0
+ENC-009190,PAT-00328,emergency medicine,emergency,0,0.31,0
+ENC-010676,PAT-03601,internal medicine,outpatient,0,0.01,0
+ENC-010060,PAT-04825,emergency medicine,outpatient,0,0,0
+ENC-002675,PAT-02675,urgent care,emergency,0,0.27,0
+ENC-006340,PAT-06340,emergency medicine,emergency,0,0.2,0
+ENC-011728,PAT-06331,internal medicine,outpatient,0,0,0
+ENC-009442,PAT-04990,allergy & immunology,emergency,0,0.72,0
+ENC-003993,PAT-03993,allergy & immunology,emergency,0,0.35,0
+ENC-002027,PAT-02027,internal medicine,emergency,0,0.02,0
+ENC-010757,PAT-05571,emergency medicine,inpatient,4,2.88,1
+ENC-008402,PAT-02161,allergy & immunology,outpatient,0,0.01,0
+ENC-010561,PAT-02220,urgent care,emergency,0,0.26,0
+ENC-000185,PAT-00185,urgent care,emergency,0,0.28,0
+ENC-008921,PAT-06537,pulmonology,outpatient,0,0,0
+ENC-000816,PAT-00816,ophthalmology,outpatient,0,0,0
+ENC-008101,PAT-03799,emergency medicine,inpatient,2,4.1,1
+ENC-002172,PAT-97138,emergency medicine,inpatient,3,3.43,1
+ENC-006959,PAT-06959,emergency medicine,outpatient,0,0,0
+ENC-002643,PAT-02643,allergy & immunology,outpatient,0,0.02,0
+ENC-000759,PAT-00759,allergy & immunology,outpatient,0,0,0
+ENC-004316,PAT-04316,allergy & immunology,emergency,0,0.08,0
+ENC-008984,PAT-01148,allergy & immunology,outpatient,0,0,0
+ENC-001953,PAT-01953,emergency medicine,outpatient,0,0,0
+ENC-000490,PAT-00490,allergy & immunology,outpatient,0,0,0
+ENC-001517,PAT-01517,dermatology,outpatient,0,0,0
+ENC-008321,PAT-03137,allergy & immunology,outpatient,0,0,0
+ENC-002599,PAT-02599,pulmonology,outpatient,0,0.06,0
+ENC-007680,PAT-04113,dermatology,outpatient,0,0.01,0
+ENC-007143,PAT-07143,allergy & immunology,outpatient,0,0,0
+ENC-002826,PAT-02826,dermatology,outpatient,0,0,0
+ENC-009062,PAT-06661,urgent care,outpatient,0,0,0
+ENC-007763,PAT-00660,emergency medicine,emergency,0,0.45,0
+ENC-008854,PAT-01665,ophthalmology,outpatient,0,0,0
+ENC-010725,PAT-01684,pulmonology,outpatient,0,0,0
+ENC-011704,PAT-01143,dermatology,outpatient,0,0.02,0
+ENC-002823,PAT-02823,dermatology,outpatient,0,0.02,0
+ENC-002547,PAT-02547,emergency medicine,outpatient,0,0.06,0
+ENC-005596,PAT-05596,emergency medicine,emergency,1,0.25,0
+ENC-010170,PAT-00465,emergency medicine,outpatient,0,0,0
+ENC-009216,PAT-06731,pulmonology,emergency,0,0.26,0
+ENC-007900,PAT-01685,allergy & immunology,outpatient,0,0,0
+ENC-004533,PAT-04533,emergency medicine,emergency,0,0.21,0
+ENC-004274,PAT-04274,allergy & immunology,inpatient,1,3.52,1
+ENC-011933,PAT-06053,dermatology,inpatient,0,2.4,1
+ENC-005365,PAT-05365,emergency medicine,outpatient,0,0.02,0
+ENC-009492,PAT-06598,emergency medicine,inpatient,2,3.5,1
+ENC-003607,PAT-03607,urgent care,outpatient,0,0,0
+ENC-002299,PAT-02299,urgent care,outpatient,0,0,0
+ENC-005901,PAT-05901,allergy & immunology,outpatient,0,0,0
+ENC-010949,PAT-04956,urgent care,outpatient,0,0,0
+ENC-011920,PAT-01068,ophthalmology,outpatient,0,0,0
+ENC-002312,PAT-02312,allergy & immunology,outpatient,0,0,0
+ENC-001686,PAT-01686,internal medicine,inpatient,0,0.39,0
+ENC-005014,PAT-05014,pediatrics,outpatient,0,0,0
+ENC-009886,PAT-03572,urgent care,emergency,0,0.24,0
+ENC-009365,PAT-01726,urgent care,outpatient,0,0.03,0
+ENC-011274,PAT-02935,allergy & immunology,inpatient,2,3.21,1
+ENC-003987,PAT-03987,pulmonology,outpatient,0,0,0
+ENC-011242,PAT-01356,allergy & immunology,outpatient,0,0.06,0
+ENC-008633,PAT-06680,allergy & immunology,outpatient,0,0,0
+ENC-006356,PAT-94811,emergency medicine,emergency,0,0.31,0
+ENC-012016,PAT-03945,internal medicine,outpatient,0,0,0
+ENC-003533,PAT-03533,emergency medicine,inpatient,6,3.43,1
+ENC-007306,PAT-07306,dermatology,outpatient,0,0.05,0
+ENC-011551,PAT-00695,emergency medicine,emergency,1,0.09,0
+ENC-002324,PAT-02324,allergy & immunology,outpatient,0,0,0
+ENC-001615,PAT-01615,urgent care,emergency,0,0.24,0
+ENC-004699,PAT-04699,allergy & immunology,outpatient,0,0,0
+ENC-011026,PAT-91444,emergency medicine,outpatient,0,0.02,0
+ENC-008026,PAT-06093,pediatrics,emergency,0,0.25,0
+ENC-005085,PAT-05085,pediatrics,outpatient,0,0,0
+ENC-001444,PAT-01444,pediatrics,outpatient,0,0.01,0
+ENC-005902,PAT-05902,internal medicine,outpatient,0,0.01,0
+ENC-004171,PAT-04171,pulmonology,outpatient,0,0.08,0
+ENC-011448,PAT-01340,urgent care,emergency,0,0.11,0
+ENC-004718,PAT-04718,urgent care,outpatient,0,0,0
+ENC-000592,PAT-00592,allergy & immunology,outpatient,0,0,0
+ENC-003315,PAT-03315,urgent care,emergency,0,0.25,0
+ENC-001649,PAT-01649,pulmonology,emergency,0,0.21,0
+ENC-000993,PAT-00993,dermatology,outpatient,0,0.02,0
+ENC-002461,PAT-02461,allergy & immunology,outpatient,0,0,0
+ENC-005343,PAT-05343,pulmonology,inpatient,0,1.1,0
+ENC-006820,PAT-06820,urgent care,outpatient,0,0,0
+ENC-005756,PAT-05756,allergy & immunology,outpatient,0,0,0
+ENC-004243,PAT-04243,pediatrics,outpatient,0,0,0
+ENC-003279,PAT-03279,pediatrics,emergency,1,0.21,0
+ENC-006703,PAT-06703,dermatology,inpatient,2,2.69,1
+ENC-003515,PAT-03515,allergy & immunology,emergency,0,0.26,0
+ENC-007299,PAT-07299,allergy & immunology,outpatient,0,0,0
+ENC-006139,PAT-06139,emergency medicine,outpatient,0,0.06,0
+ENC-009431,PAT-04960,pulmonology,outpatient,0,0.01,0
+ENC-006328,PAT-06328,emergency medicine,emergency,0,0.3,0
+ENC-008965,PAT-01167,urgent care,emergency,0,0.27,0
+ENC-007133,PAT-07133,pulmonology,outpatient,0,0.03,0
+ENC-011409,PAT-05261,allergy & immunology,outpatient,0,0,0
+ENC-002988,PAT-02988,urgent care,outpatient,0,0,0
+ENC-000854,PAT-00854,urgent care,outpatient,0,0.01,0
+ENC-000078,PAT-00078,pulmonology,emergency,1,0.15,0
+ENC-003052,PAT-03052,allergy & immunology,emergency,0,0.44,0
+ENC-012036,PAT-06703,allergy & immunology,outpatient,0,0,0
+ENC-002610,PAT-02610,urgent care,outpatient,0,0.02,0
+ENC-005490,PAT-05490,emergency medicine,outpatient,0,0.03,0
+ENC-009534,PAT-00239,allergy & immunology,outpatient,0,0,0
+ENC-008881,PAT-01519,emergency medicine,emergency,0,0.3,0
+ENC-001150,PAT-01150,dermatology,outpatient,0,0,0
+ENC-007727,PAT-01497,emergency medicine,emergency,1,0,0
+ENC-004222,PAT-04222,allergy & immunology,outpatient,0,0,0
+ENC-009565,PAT-06455,emergency medicine,emergency,0,0.12,0
+ENC-010803,PAT-07445,allergy & immunology,outpatient,0,0.04,0
+ENC-007399,PAT-07399,pediatrics,outpatient,0,0,0
+ENC-010056,PAT-04942,urgent care,emergency,0,0.24,0
+ENC-007009,PAT-07009,urgent care,outpatient,0,0,0
+ENC-011867,PAT-04914,urgent care,emergency,0,0.24,0
+ENC-008741,PAT-04176,emergency medicine,outpatient,0,0.03,0
+ENC-004655,PAT-04655,urgent care,outpatient,0,0.01,0
+ENC-009196,PAT-04198,emergency medicine,emergency,0,0.05,0
+ENC-000568,PAT-00568,internal medicine,outpatient,0,0,0
+ENC-004899,PAT-04899,emergency medicine,emergency,0,0.25,0
+ENC-008374,PAT-04407,allergy & immunology,outpatient,0,0,0
+ENC-003614,PAT-03614,urgent care,emergency,0,0.23,0
+ENC-003311,PAT-03311,internal medicine,outpatient,0,0,0
+ENC-007948,PAT-03583,pulmonology,outpatient,0,0,0
+ENC-003159,PAT-03159,emergency medicine,outpatient,0,0.02,0
+ENC-004881,PAT-04881,allergy & immunology,outpatient,0,0,0
+ENC-005410,PAT-05410,allergy & immunology,outpatient,0,0.01,0
+ENC-004102,PAT-04102,emergency medicine,outpatient,0,0.03,0
+ENC-003214,PAT-03214,emergency medicine,emergency,1,0.18,0
+ENC-008813,PAT-06630,ophthalmology,outpatient,0,0,0
+ENC-002646,PAT-02646,emergency medicine,emergency,0,0.18,0
+ENC-005849,PAT-05849,pediatrics,outpatient,0,0,0
+ENC-010926,PAT-02925,allergy & immunology,outpatient,0,0,0
+ENC-011492,PAT-03895,allergy & immunology,outpatient,0,0,0
+ENC-011159,PAT-05410,emergency medicine,inpatient,5,3.39,1
+ENC-004305,PAT-04305,emergency medicine,outpatient,0,0,0
+ENC-002276,PAT-02276,dermatology,outpatient,0,0.04,0
+ENC-002908,PAT-02908,pulmonology,outpatient,0,0,0
+ENC-010570,PAT-02428,allergy & immunology,outpatient,0,0,0
+ENC-011745,PAT-00329,pediatrics,outpatient,0,0,0
+ENC-002346,PAT-02346,emergency medicine,inpatient,4,3.81,1
+ENC-006122,PAT-06122,urgent care,emergency,0,0.21,0
+ENC-003739,PAT-03739,pulmonology,outpatient,0,0,0
+ENC-005028,PAT-05028,allergy & immunology,outpatient,0,0,0
+ENC-005630,PAT-05630,internal medicine,outpatient,0,0,0
+ENC-011649,PAT-03383,internal medicine,emergency,0,0.15,0
+ENC-003012,PAT-03012,allergy & immunology,outpatient,0,0,0
+ENC-009390,PAT-07088,allergy & immunology,outpatient,0,0,0
+ENC-005792,PAT-05792,ophthalmology,outpatient,0,0.01,0
+ENC-008013,PAT-06362,pediatrics,emergency,0,0.08,0
+ENC-002311,PAT-02311,urgent care,outpatient,0,0.02,0
+ENC-006323,PAT-06323,pediatrics,outpatient,0,0,0
+ENC-000648,PAT-00648,internal medicine,outpatient,0,0,0
+ENC-003745,PAT-03745,allergy & immunology,outpatient,0,0,0
+ENC-008911,PAT-03259,allergy & immunology,outpatient,0,0.01,0
+ENC-003213,PAT-03213,urgent care,outpatient,0,0.04,0
+ENC-006589,PAT-06589,allergy & immunology,outpatient,0,0.01,0
+ENC-011298,PAT-07247,allergy & immunology,outpatient,1,1.18,0
+ENC-007036,PAT-07036,pulmonology,outpatient,0,0,0
+ENC-002373,PAT-02373,emergency medicine,emergency,0,0.29,0
+ENC-005673,PAT-05673,pulmonology,emergency,0,0.31,0
+ENC-000953,PAT-00953,dermatology,outpatient,0,0,0
+ENC-004960,PAT-04960,pulmonology,outpatient,0,0,0
+ENC-010753,PAT-00338,dermatology,outpatient,0,0.03,0
+ENC-005042,PAT-05042,internal medicine,outpatient,0,0.03,0
+ENC-001384,PAT-01384,allergy & immunology,outpatient,0,0.06,0
+ENC-011670,PAT-04049,allergy & immunology,outpatient,0,0.02,0
+ENC-010037,PAT-05718,pediatrics,outpatient,0,0,0
+ENC-006353,PAT-06353,pulmonology,outpatient,0,0.01,0
+ENC-007971,PAT-03404,pediatrics,outpatient,0,0,0
+ENC-007478,PAT-07478,pulmonology,emergency,0,0.21,0
+ENC-004779,PAT-04779,urgent care,outpatient,0,0.02,0
+ENC-005944,PAT-05944,urgent care,emergency,0,0.27,0
+ENC-004264,PAT-04264,dermatology,outpatient,0,0.16,0
+ENC-009522,PAT-03483,emergency medicine,outpatient,0,0.02,0
+ENC-001147,PAT-01147,dermatology,outpatient,0,0.02,0
+ENC-004443,PAT-04443,pulmonology,emergency,0,0.27,0
+ENC-006958,PAT-06958,dermatology,inpatient,5,1.9,1
+ENC-001894,PAT-01894,dermatology,inpatient,3,3.24,1
+ENC-007662,PAT-03917,emergency medicine,outpatient,0,0,0
+ENC-003434,PAT-03434,allergy & immunology,outpatient,0,0,0
+ENC-012051,PAT-94901,urgent care,outpatient,0,0,0
+ENC-005743,PAT-05743,pediatrics,outpatient,0,0.03,0
+ENC-008670,PAT-07314,emergency medicine,outpatient,0,0.01,0
+ENC-011245,PAT-00761,allergy & immunology,inpatient,1,3.3,1
+ENC-003793,PAT-03793,emergency medicine,outpatient,0,0,0
+ENC-010215,PAT-05442,allergy & immunology,outpatient,0,0,0
+ENC-011259,PAT-05244,urgent care,outpatient,0,0.01,0
+ENC-002144,PAT-02144,emergency medicine,outpatient,0,0.01,0
+ENC-009295,PAT-05434,internal medicine,emergency,1,0.02,0
+ENC-010273,PAT-05371,emergency medicine,emergency,1,0.15,0
+ENC-008116,PAT-03840,allergy & immunology,emergency,1,0.33,0
+ENC-006810,PAT-06810,pulmonology,emergency,1,0.19,0
+ENC-004172,PAT-04172,allergy & immunology,outpatient,0,0,0
+ENC-001123,PAT-01123,pediatrics,outpatient,0,0,0
+ENC-002938,PAT-02938,allergy & immunology,outpatient,0,0,0
+ENC-008936,PAT-05650,dermatology,outpatient,0,0.11,0
+ENC-009325,PAT-01521,allergy & immunology,outpatient,0,0,0
+ENC-006768,PAT-06768,emergency medicine,outpatient,0,0,0
+ENC-006379,PAT-06379,urgent care,emergency,1,0.16,0
+ENC-002394,PAT-02394,emergency medicine,emergency,0,0.21,0
+ENC-007523,PAT-07523,dermatology,outpatient,0,0,0
+ENC-009999,PAT-01044,dermatology,outpatient,0,0.16,0
+ENC-007859,PAT-00888,internal medicine,outpatient,0,0,0
+ENC-003901,PAT-03901,pediatrics,outpatient,0,0,0
+ENC-000157,PAT-00157,allergy & immunology,outpatient,0,0.01,0
+ENC-003077,PAT-03077,allergy & immunology,outpatient,0,0,0
+ENC-007720,PAT-03974,dermatology,outpatient,0,0,0
+ENC-000794,PAT-00794,allergy & immunology,emergency,0,0.36,0
+ENC-000749,PAT-00749,urgent care,emergency,0,0.13,0
+ENC-011150,PAT-06625,allergy & immunology,outpatient,0,0,0
+ENC-003843,PAT-03843,pediatrics,outpatient,0,0,0
+ENC-005656,PAT-05656,allergy & immunology,inpatient,4,3.43,1
+ENC-000082,PAT-00082,urgent care,emergency,0,0.4,0
+ENC-008830,PAT-06315,emergency medicine,outpatient,0,0.07,0
+ENC-000782,PAT-00782,emergency medicine,emergency,0,0.22,0
+ENC-010786,PAT-03883,dermatology,outpatient,0,0.02,0
+ENC-008664,PAT-00049,allergy & immunology,outpatient,0,0,0
+ENC-009854,PAT-01014,emergency medicine,inpatient,0,3.33,1
+ENC-009541,PAT-01815,allergy & immunology,outpatient,0,0,0
+ENC-006211,PAT-06211,pulmonology,outpatient,0,0.01,0
+ENC-004490,PAT-04490,ophthalmology,outpatient,0,0.03,0
+ENC-009012,PAT-06661,emergency medicine,emergency,1,0.43,0
+ENC-011678,PAT-04022,pediatrics,outpatient,0,0,0
+ENC-000294,PAT-00294,emergency medicine,emergency,0,0.21,0
+ENC-009979,PAT-06964,urgent care,outpatient,0,0,0
+ENC-001829,PAT-01829,internal medicine,outpatient,0,0.01,0
+ENC-011676,PAT-05797,allergy & immunology,outpatient,0,0,0
+ENC-006033,PAT-06033,urgent care,outpatient,0,0,0
+ENC-006767,PAT-06767,emergency medicine,emergency,1,0.13,0
+ENC-008964,PAT-05243,pediatrics,outpatient,0,0.03,0
+ENC-002159,PAT-02159,allergy & immunology,emergency,0,0.26,0
+ENC-008718,PAT-02902,allergy & immunology,outpatient,0,0.01,0
+ENC-005330,PAT-05330,allergy & immunology,emergency,0,0.52,0
+ENC-011353,PAT-07471,urgent care,outpatient,0,0,0
+ENC-010661,PAT-01587,allergy & immunology,outpatient,0,0,0
+ENC-000004,PAT-00004,dermatology,outpatient,0,0,0
+ENC-005163,PAT-05163,ophthalmology,outpatient,0,0.05,0
+ENC-007318,PAT-07318,emergency medicine,emergency,0,0.2,0
+ENC-000601,PAT-00601,urgent care,outpatient,0,0.02,0
+ENC-008797,PAT-06940,urgent care,emergency,1,0.35,0
+ENC-003756,PAT-03756,allergy & immunology,outpatient,0,0,0
+ENC-007311,PAT-07311,allergy & immunology,outpatient,0,0,0
+ENC-003054,PAT-03054,emergency medicine,outpatient,0,0.03,0
+ENC-004869,PAT-04869,pediatrics,outpatient,0,0,0
+ENC-004863,PAT-04863,pediatrics,outpatient,0,0,0
+ENC-001192,PAT-01192,allergy & immunology,outpatient,0,0,0
+ENC-001328,PAT-01328,allergy & immunology,outpatient,0,0,0
+ENC-003817,PAT-03817,ophthalmology,outpatient,0,0,0
+ENC-002570,PAT-02570,emergency medicine,emergency,0,0.18,0
+ENC-008307,PAT-06331,emergency medicine,outpatient,0,0,0
+ENC-006196,PAT-06196,allergy & immunology,outpatient,0,0,0
+ENC-004298,PAT-04298,allergy & immunology,outpatient,0,0,0
+ENC-000808,PAT-00808,pediatrics,outpatient,0,0,0
+ENC-003103,PAT-03103,pediatrics,outpatient,0,0,0
+ENC-004081,PAT-04081,allergy & immunology,outpatient,0,0,0
+ENC-011865,PAT-01376,internal medicine,outpatient,0,0.01,0
+ENC-000050,PAT-00050,allergy & immunology,outpatient,0,0,0
+ENC-003475,PAT-03475,allergy & immunology,outpatient,0,0,0
+ENC-004328,PAT-04328,pulmonology,outpatient,0,0.01,0
+ENC-002094,PAT-02094,allergy & immunology,outpatient,0,0,0
+ENC-007012,PAT-07012,emergency medicine,emergency,0,0.5,0
+ENC-005299,PAT-05299,allergy & immunology,outpatient,0,0,0
+ENC-004430,PAT-04430,pediatrics,outpatient,0,0.01,0
+ENC-010525,PAT-04678,emergency medicine,outpatient,0,0,0
+ENC-010439,PAT-06273,internal medicine,outpatient,0,0.03,0
+ENC-005484,PAT-05484,emergency medicine,outpatient,0,0,0
+ENC-000236,PAT-00236,allergy & immunology,outpatient,0,0,0
+ENC-010147,PAT-07552,allergy & immunology,emergency,0,0.12,0
+ENC-007976,PAT-03381,allergy & immunology,outpatient,0,0,0
+ENC-004773,PAT-04773,emergency medicine,inpatient,1,1.92,0
+ENC-001339,PAT-01339,emergency medicine,outpatient,0,0.02,0
+ENC-009426,PAT-01995,allergy & immunology,outpatient,0,0,0
+ENC-002065,PAT-02065,urgent care,emergency,0,0.24,0
+ENC-007666,PAT-01521,emergency medicine,emergency,0,0.2,0
+ENC-009888,PAT-05454,emergency medicine,emergency,1,0.24,0
+ENC-007583,PAT-07583,urgent care,outpatient,0,0.02,0
+ENC-010645,PAT-06540,ophthalmology,outpatient,0,0,0
+ENC-002364,PAT-02364,urgent care,emergency,0,0.23,0
+ENC-002946,PAT-02946,urgent care,outpatient,0,0,0
+ENC-000546,PAT-00546,emergency medicine,emergency,0,0.21,0
+ENC-004370,PAT-04370,allergy & immunology,outpatient,0,0,0
+ENC-011903,PAT-00047,allergy & immunology,outpatient,0,0,0
+ENC-009047,PAT-03502,emergency medicine,outpatient,0,0.02,0
+ENC-001846,PAT-01846,allergy & immunology,emergency,1,0.06,0
+ENC-008674,PAT-03190,urgent care,inpatient,0,0.34,0
+ENC-000473,PAT-00473,pulmonology,outpatient,0,0.02,0
+ENC-011033,PAT-01175,urgent care,outpatient,0,0.01,0
+ENC-009355,PAT-00095,allergy & immunology,outpatient,0,0.1,0
+ENC-011579,PAT-02671,allergy & immunology,outpatient,0,0,0
+ENC-006002,PAT-06002,pediatrics,outpatient,0,0,0
+ENC-007618,PAT-00463,emergency medicine,emergency,1,0.29,0
+ENC-009184,PAT-05116,dermatology,outpatient,0,0.15,0
+ENC-004715,PAT-04715,dermatology,outpatient,0,0,0
+ENC-004717,PAT-04717,ophthalmology,outpatient,0,0.03,0
+ENC-006058,PAT-06058,emergency medicine,inpatient,0,1.74,1
+ENC-003997,PAT-03997,urgent care,emergency,0,0.12,0
+ENC-006036,PAT-06036,pediatrics,outpatient,0,0.01,0
+ENC-002458,PAT-02458,dermatology,outpatient,0,0,0
+ENC-002967,PAT-02967,internal medicine,outpatient,0,0.01,0
+ENC-009182,PAT-01103,dermatology,outpatient,0,0.02,0
+ENC-005358,PAT-05358,urgent care,inpatient,0,0.38,0
+ENC-012130,PAT-05965,allergy & immunology,outpatient,0,0,0
+ENC-005546,PAT-05546,internal medicine,outpatient,0,0,0
+ENC-007790,PAT-90282,allergy & immunology,outpatient,0,0,0
+ENC-009649,PAT-07269,allergy & immunology,inpatient,2,1.56,1
+ENC-010792,PAT-01761,allergy & immunology,outpatient,0,0,0
+ENC-008045,PAT-05264,allergy & immunology,outpatient,0,0.02,0
+ENC-000915,PAT-00915,allergy & immunology,outpatient,0,0,0
+ENC-012140,PAT-03653,allergy & immunology,outpatient,0,0.01,0
+ENC-005148,PAT-05148,allergy & immunology,emergency,1,0.4,0
+ENC-006053,PAT-06053,pediatrics,outpatient,0,0,0
+ENC-000097,PAT-00097,emergency medicine,emergency,1,0.22,0
+ENC-000195,PAT-00195,allergy & immunology,outpatient,0,0.01,0
+ENC-009877,PAT-98793,internal medicine,emergency,0,0.19,0
+ENC-003210,PAT-03210,urgent care,outpatient,0,0.01,0
+ENC-000834,PAT-00834,urgent care,outpatient,0,0,0
+ENC-003275,PAT-03275,allergy & immunology,outpatient,0,0,0
+ENC-010403,PAT-05674,emergency medicine,outpatient,0,0,0
+ENC-005676,PAT-05676,emergency medicine,emergency,0,0.28,0
+ENC-006441,PAT-06441,pediatrics,outpatient,0,0.03,0
+ENC-002787,PAT-02787,allergy & immunology,outpatient,0,0.03,0
+ENC-000525,PAT-00525,allergy & immunology,emergency,0,0.44,0
+ENC-011913,PAT-00611,allergy & immunology,outpatient,0,0,0
+ENC-000636,PAT-00636,urgent care,outpatient,0,0,0
+ENC-002132,PAT-02132,internal medicine,outpatient,0,0,0
+ENC-006414,PAT-06414,internal medicine,outpatient,0,0.02,0
+ENC-001497,PAT-01497,emergency medicine,outpatient,0,0,0
+ENC-008185,PAT-04600,emergency medicine,inpatient,1,3.68,1
+ENC-001471,PAT-01471,internal medicine,emergency,0,0.28,0
+ENC-004870,PAT-04870,dermatology,outpatient,0,0,0
+ENC-008808,PAT-06931,dermatology,outpatient,0,0,0
+ENC-011937,PAT-03495,allergy & immunology,outpatient,0,0,0
+ENC-003201,PAT-03201,dermatology,outpatient,0,0.01,0
+ENC-001931,PAT-01931,emergency medicine,outpatient,0,0.01,0
+ENC-009422,PAT-05638,internal medicine,outpatient,0,0,0
+ENC-005544,PAT-05544,allergy & immunology,outpatient,0,0,0
+ENC-001323,PAT-01323,urgent care,emergency,0,0.18,0
+ENC-003742,PAT-03742,pediatrics,outpatient,0,0,0
+ENC-007447,PAT-07447,dermatology,emergency,0,0.15,0
+ENC-011944,PAT-04814,allergy & immunology,outpatient,0,0,0
+ENC-008998,PAT-05513,urgent care,outpatient,0,0.01,0
+ENC-000520,PAT-00520,pulmonology,outpatient,0,0,0
+ENC-009760,PAT-00797,allergy & immunology,outpatient,0,0.01,0
+ENC-000054,PAT-00054,internal medicine,outpatient,0,0,0
+ENC-005644,PAT-05644,pulmonology,emergency,0,0.2,0
+ENC-006956,PAT-06956,emergency medicine,outpatient,0,0.01,0
+ENC-000656,PAT-00656,allergy & immunology,outpatient,0,0,0
+ENC-010105,PAT-03825,allergy & immunology,outpatient,0,0,0
+ENC-008094,PAT-01751,urgent care,emergency,0,0.24,0
+ENC-001452,PAT-01452,internal medicine,emergency,0,0.25,0
+ENC-009305,PAT-05228,ophthalmology,outpatient,0,0,0
+ENC-001998,PAT-01998,allergy & immunology,outpatient,0,0,0
+ENC-008167,PAT-04086,pulmonology,emergency,0,0.23,0
+ENC-008351,PAT-06055,allergy & immunology,outpatient,0,0,0
+ENC-007999,PAT-05386,urgent care,outpatient,0,0,0
+ENC-011679,PAT-01656,allergy & immunology,outpatient,0,0.01,0
+ENC-007568,PAT-07568,emergency medicine,outpatient,0,0.01,0
+ENC-005492,PAT-05492,urgent care,outpatient,0,0.04,0
+ENC-005012,PAT-05012,allergy & immunology,outpatient,0,0.01,0
+ENC-001702,PAT-01702,allergy & immunology,outpatient,0,0.01,0
+ENC-001757,PAT-98915,allergy & immunology,emergency,0,0.09,0
+ENC-001293,PAT-01293,allergy & immunology,outpatient,0,0,0
+ENC-008442,PAT-03859,allergy & immunology,outpatient,0,0.01,0
+ENC-006291,PAT-06291,internal medicine,emergency,0,0.17,0
+ENC-003198,PAT-03198,internal medicine,outpatient,0,0,0
+ENC-003910,PAT-03910,allergy & immunology,outpatient,0,0.02,0
+ENC-002444,PAT-02444,internal medicine,outpatient,0,0.07,0
+ENC-001762,PAT-01762,allergy & immunology,outpatient,0,0.02,0
+ENC-008782,PAT-02485,dermatology,outpatient,0,0,0
+ENC-010391,PAT-04893,pulmonology,outpatient,0,0,0
+ENC-010547,PAT-05023,allergy & immunology,inpatient,4,3.57,1
+ENC-001061,PAT-01061,emergency medicine,emergency,0,0.37,0
+ENC-008972,PAT-00278,emergency medicine,outpatient,0,0.02,0
+ENC-011844,PAT-01971,pulmonology,outpatient,0,0,0
+ENC-009283,PAT-06958,allergy & immunology,outpatient,0,0,0
+ENC-003906,PAT-03906,allergy & immunology,outpatient,0,0,0
+ENC-007178,PAT-07178,urgent care,outpatient,0,0.09,0
+ENC-010465,PAT-02454,pulmonology,emergency,0,0.23,0
+ENC-005541,PAT-05541,emergency medicine,emergency,0,0.18,0
+ENC-003791,PAT-03791,allergy & immunology,outpatient,0,0,0
+ENC-007431,PAT-07431,pediatrics,outpatient,0,0,0
+ENC-005235,PAT-05235,allergy & immunology,outpatient,0,0,0
+ENC-003619,PAT-03619,ophthalmology,outpatient,0,0.02,0
+ENC-008303,PAT-03414,emergency medicine,emergency,0,0.25,0
+ENC-003497,PAT-03497,allergy & immunology,inpatient,5,3.26,1
+ENC-011813,PAT-01400,internal medicine,outpatient,0,0.13,0
+ENC-000437,PAT-00437,allergy & immunology,outpatient,0,0.02,0
+ENC-007247,PAT-07247,urgent care,emergency,0,0.26,0
+ENC-007637,PAT-05321,urgent care,emergency,0,0.23,0
+ENC-008017,PAT-05690,allergy & immunology,emergency,0,0.09,0
+ENC-000213,PAT-00213,emergency medicine,emergency,0,0.23,0
+ENC-006314,PAT-06314,pediatrics,outpatient,0,0.01,0
+ENC-010356,PAT-05484,allergy & immunology,emergency,1,0.36,0
+ENC-002805,PAT-02805,emergency medicine,outpatient,0,0.01,0
+ENC-012121,PAT-00442,urgent care,outpatient,0,0,0
+ENC-003455,PAT-03455,urgent care,emergency,1,0.17,0
+ENC-009975,PAT-05969,allergy & immunology,outpatient,0,0,0
+ENC-001751,PAT-01751,internal medicine,inpatient,4,2.13,1
+ENC-011946,PAT-03113,emergency medicine,emergency,0,0.19,0
+ENC-008206,PAT-05835,allergy & immunology,outpatient,0,0,0
+ENC-008084,PAT-06405,urgent care,outpatient,0,0.01,0
+ENC-000616,PAT-00616,dermatology,outpatient,0,0.01,0
+ENC-005747,PAT-05747,allergy & immunology,outpatient,0,0,0
+ENC-007902,PAT-02119,dermatology,outpatient,0,0.01,0
+ENC-001995,PAT-01995,emergency medicine,inpatient,1,3.21,1
+ENC-008271,PAT-03584,pulmonology,emergency,0,0.27,0
+ENC-000562,PAT-00562,internal medicine,outpatient,0,0,0
+ENC-008484,PAT-06909,urgent care,outpatient,0,0,0
+ENC-006795,PAT-06795,internal medicine,emergency,0,0.12,0
+ENC-001580,PAT-01580,emergency medicine,emergency,0,0.19,0
+ENC-011099,PAT-00941,allergy & immunology,outpatient,0,0,0
+ENC-000346,PAT-00346,emergency medicine,emergency,1,0.26,0
+ENC-009179,PAT-05766,urgent care,emergency,0,0.28,0
+ENC-011625,PAT-05152,allergy & immunology,outpatient,0,0,0
+ENC-005470,PAT-05470,urgent care,outpatient,0,0,0
+ENC-002474,PAT-98915,dermatology,inpatient,6,2.93,1
+ENC-005906,PAT-05906,allergy & immunology,outpatient,0,0.02,0
+ENC-011559,PAT-04215,internal medicine,outpatient,0,0.07,0
+ENC-006331,PAT-06331,allergy & immunology,outpatient,0,0,0
+ENC-004121,PAT-04121,emergency medicine,outpatient,0,0.01,0
+ENC-011310,PAT-07469,pediatrics,outpatient,0,0.01,0
+ENC-008110,PAT-01526,emergency medicine,emergency,1,0.28,0
+ENC-007184,PAT-07184,allergy & immunology,emergency,0,0.23,0
+ENC-010638,PAT-02925,dermatology,outpatient,0,0,0
+ENC-004252,PAT-04252,emergency medicine,outpatient,0,0,0
+ENC-005818,PAT-05818,pulmonology,emergency,0,0.23,0
+ENC-000960,PAT-00960,allergy & immunology,emergency,0,0.1,0
+ENC-004288,PAT-04288,pediatrics,emergency,0,0.21,0
+ENC-002924,PAT-02924,allergy & immunology,outpatient,0,0,0
+ENC-011553,PAT-04135,urgent care,outpatient,0,0,0
+ENC-010653,PAT-07568,emergency medicine,emergency,0,0.27,0
+ENC-010236,PAT-03268,allergy & immunology,inpatient,4,3.53,1
+ENC-001527,PAT-01527,allergy & immunology,inpatient,4,3.18,1
+ENC-004075,PAT-04075,dermatology,outpatient,0,0.01,0
+ENC-000117,PAT-00117,allergy & immunology,outpatient,0,0,0
+ENC-004360,PAT-04360,allergy & immunology,emergency,0,0.08,0
+ENC-004846,PAT-04846,internal medicine,emergency,0,0.24,0
+ENC-010180,PAT-07123,allergy & immunology,inpatient,6,3.27,1
+ENC-009532,PAT-04188,pulmonology,outpatient,0,0.01,0
+ENC-005372,PAT-05372,allergy & immunology,emergency,0,0.17,0
+ENC-000905,PAT-00905,emergency medicine,emergency,0,0.12,0
+ENC-008098,PAT-06135,allergy & immunology,emergency,1,0.19,0
+ENC-009976,PAT-00577,urgent care,outpatient,0,0,0
+ENC-000583,PAT-00583,emergency medicine,outpatient,0,0.04,0
+ENC-012170,PAT-03813,emergency medicine,outpatient,0,0,0
+ENC-005151,PAT-05151,allergy & immunology,outpatient,0,0,0
+ENC-008126,PAT-04504,allergy & immunology,outpatient,0,0.01,0
+ENC-009809,PAT-07345,urgent care,outpatient,0,0,0
+ENC-008729,PAT-01457,emergency medicine,outpatient,0,0.98,0
+ENC-011143,PAT-05291,emergency medicine,inpatient,6,3.48,1
+ENC-012160,PAT-03486,allergy & immunology,outpatient,0,0,0
+ENC-000879,PAT-00879,urgent care,outpatient,0,0.05,0
+ENC-000929,PAT-00929,allergy & immunology,emergency,0,0.04,0
+ENC-000890,PAT-00890,allergy & immunology,outpatient,0,0,0
+ENC-004251,PAT-04251,dermatology,outpatient,0,0.01,0
+ENC-010610,PAT-05836,allergy & immunology,outpatient,0,0,0
+ENC-010260,PAT-00889,emergency medicine,outpatient,0,0,0
+ENC-002188,PAT-02188,emergency medicine,emergency,1,0.25,0
+ENC-009148,PAT-00628,allergy & immunology,outpatient,0,0,0
+ENC-009647,PAT-01454,internal medicine,outpatient,0,0,0
+ENC-008176,PAT-04552,emergency medicine,outpatient,0,0,0
+ENC-002233,PAT-02233,allergy & immunology,outpatient,0,0,0
+ENC-004707,PAT-04707,allergy & immunology,outpatient,0,0,0
+ENC-003600,PAT-03600,allergy & immunology,outpatient,0,0,0
+ENC-009553,PAT-03364,dermatology,outpatient,0,0,0
+ENC-011319,PAT-03195,allergy & immunology,outpatient,0,0.01,0
+ENC-010501,PAT-02373,allergy & immunology,outpatient,0,0.01,0
+ENC-004455,PAT-04455,urgent care,outpatient,0,0.02,0
+ENC-002359,PAT-02359,internal medicine,inpatient,6,3.74,1
+ENC-001214,PAT-01214,emergency medicine,outpatient,0,0,0
+ENC-000472,PAT-00472,allergy & immunology,outpatient,0,0,0
+ENC-011039,PAT-05274,pediatrics,outpatient,0,0,0
+ENC-006535,PAT-06535,allergy & immunology,emergency,0,0.07,0
+ENC-007084,PAT-07084,allergy & immunology,outpatient,0,0,0
+ENC-007113,PAT-07113,emergency medicine,outpatient,0,0,0
+ENC-005526,PAT-05526,dermatology,outpatient,0,0.02,0
+ENC-002528,PAT-02528,allergy & immunology,outpatient,0,0,0
+ENC-006358,PAT-06358,allergy & immunology,outpatient,0,0,0
+ENC-009285,PAT-07322,pediatrics,outpatient,0,0.03,0
+ENC-000595,PAT-00595,emergency medicine,emergency,0,0.42,0
+ENC-008313,PAT-00078,emergency medicine,inpatient,1,3.18,1
+ENC-011125,PAT-03572,allergy & immunology,outpatient,0,0,0
+ENC-006316,PAT-06316,allergy & immunology,outpatient,0,0.03,0
+ENC-003974,PAT-03974,urgent care,emergency,0,0.05,0
+ENC-012026,PAT-03742,pediatrics,outpatient,0,0,0
+ENC-003824,PAT-03824,emergency medicine,outpatient,0,0.02,0
+ENC-010466,PAT-01901,internal medicine,outpatient,0,0,0
+ENC-001326,PAT-01326,internal medicine,emergency,0,0.24,0
+ENC-004515,PAT-04515,dermatology,outpatient,0,0,0
+ENC-010458,PAT-05996,dermatology,outpatient,0,0,0
+ENC-010963,PAT-07275,allergy & immunology,emergency,0,0.21,0
+ENC-007609,PAT-01428,internal medicine,outpatient,0,0,0
+ENC-005457,PAT-05457,allergy & immunology,outpatient,0,0,0
+ENC-003594,PAT-03594,emergency medicine,emergency,0,0.62,0
+ENC-003364,PAT-03364,allergy & immunology,outpatient,0,0,0
+ENC-009805,PAT-04407,emergency medicine,outpatient,0,0,0
+ENC-010875,PAT-05096,urgent care,outpatient,0,0,0
+ENC-011756,PAT-95967,pediatrics,outpatient,0,0,0
+ENC-005228,PAT-05228,pulmonology,outpatient,0,0,0
+ENC-005098,PAT-05098,allergy & immunology,outpatient,0,0,0
+ENC-011591,PAT-06252,allergy & immunology,outpatient,0,0,0
+ENC-011961,PAT-01235,allergy & immunology,emergency,0,0.2,0
+ENC-010584,PAT-00025,allergy & immunology,outpatient,0,0,0
+ENC-010577,PAT-05606,urgent care,emergency,0,0.29,0
+ENC-009543,PAT-06748,emergency medicine,outpatient,0,0,0
+ENC-000471,PAT-00471,pulmonology,emergency,1,0.2,0
+ENC-002593,PAT-02593,allergy & immunology,outpatient,0,0,0
+ENC-009078,PAT-02208,pediatrics,outpatient,0,0,0
+ENC-011503,PAT-01047,allergy & immunology,outpatient,0,0,0
+ENC-003199,PAT-03199,pediatrics,outpatient,0,0,0
+ENC-005327,PAT-05327,allergy & immunology,outpatient,0,0,0
+ENC-003790,PAT-03790,emergency medicine,emergency,1,0.35,0
+ENC-005988,PAT-05988,allergy & immunology,outpatient,0,0,0
+ENC-005120,PAT-05120,allergy & immunology,outpatient,0,0.02,0
+ENC-003627,PAT-03627,allergy & immunology,outpatient,0,0,0
+ENC-006607,PAT-06607,emergency medicine,outpatient,0,0.01,0
+ENC-012111,PAT-02593,pulmonology,outpatient,0,0.03,0
+ENC-006845,PAT-06845,pulmonology,outpatient,0,0.01,0
+ENC-003920,PAT-03920,emergency medicine,emergency,0,0.23,0
+ENC-011417,PAT-02289,pulmonology,outpatient,0,0,0
+ENC-000612,PAT-00612,allergy & immunology,outpatient,0,0,0
+ENC-003496,PAT-03496,dermatology,outpatient,0,0.01,0
+ENC-010164,PAT-03512,allergy & immunology,outpatient,0,0,0
+ENC-008031,PAT-03963,allergy & immunology,outpatient,0,0.04,0
+ENC-010696,PAT-03057,allergy & immunology,emergency,0,0.16,0
+ENC-004350,PAT-04350,dermatology,outpatient,0,0.01,0
+ENC-005336,PAT-05336,pediatrics,outpatient,0,0,0
+ENC-007620,PAT-04686,allergy & immunology,outpatient,0,0,0
+ENC-004170,PAT-04170,urgent care,emergency,1,0.22,0
+ENC-007433,PAT-07433,emergency medicine,outpatient,1,1,1
+ENC-008169,PAT-01719,allergy & immunology,emergency,0,0.23,0
+ENC-003027,PAT-03027,emergency medicine,outpatient,0,0.04,0
+ENC-009241,PAT-04760,internal medicine,outpatient,0,0,0
+ENC-005377,PAT-05377,allergy & immunology,outpatient,0,0,0
+ENC-004966,PAT-04966,internal medicine,outpatient,0,0,0
+ENC-008234,PAT-05572,pulmonology,emergency,1,0.23,0
+ENC-007854,PAT-01984,dermatology,outpatient,0,0.01,0
+ENC-009451,PAT-04055,allergy & immunology,outpatient,0,0,0
+ENC-000523,PAT-00523,allergy & immunology,outpatient,0,0,0
+ENC-011525,PAT-00971,internal medicine,outpatient,0,0,0
+ENC-007198,PAT-07198,internal medicine,outpatient,0,0.04,0
+ENC-004085,PAT-04085,internal medicine,outpatient,0,0.04,0
+ENC-003394,PAT-03394,allergy & immunology,outpatient,0,0.02,0
+ENC-007667,PAT-02535,pulmonology,outpatient,0,0.01,0
+ENC-008661,PAT-06521,pediatrics,outpatient,0,0,0
+ENC-003782,PAT-03782,emergency medicine,emergency,1,0.2,0
+ENC-008071,PAT-06515,allergy & immunology,emergency,1,0.19,0
+ENC-006935,PAT-06935,emergency medicine,outpatient,0,0.94,0
+ENC-004622,PAT-04622,allergy & immunology,outpatient,0,0,0
+ENC-005000,PAT-05000,emergency medicine,outpatient,0,0.02,0
+ENC-001543,PAT-01543,internal medicine,outpatient,0,0,0
+ENC-006273,PAT-06273,pulmonology,emergency,0,0.22,0
+ENC-001241,PAT-01241,urgent care,emergency,0,0.19,0
+ENC-008549,PAT-03434,pulmonology,emergency,0,0.14,0
+ENC-008732,PAT-05968,allergy & immunology,outpatient,0,0,0
+ENC-005366,PAT-05366,allergy & immunology,outpatient,0,0,0
+ENC-009558,PAT-07147,pulmonology,outpatient,0,0.01,0
+ENC-006802,PAT-06802,urgent care,outpatient,0,0.01,0
+ENC-005130,PAT-05130,internal medicine,outpatient,0,0.01,0
+ENC-005287,PAT-05287,allergy & immunology,outpatient,0,0,0
+ENC-002689,PAT-02689,allergy & immunology,outpatient,0,0,0
+ENC-009855,PAT-04201,emergency medicine,outpatient,0,0,0
+ENC-004885,PAT-04885,emergency medicine,emergency,0,0.18,0
+ENC-009087,PAT-03832,allergy & immunology,outpatient,0,0,0
+ENC-011581,PAT-05959,internal medicine,outpatient,0,0.13,0
+ENC-009713,PAT-07456,emergency medicine,inpatient,6,3.7,1
+ENC-010913,PAT-01953,urgent care,outpatient,0,0.14,0
+ENC-000315,PAT-00315,allergy & immunology,outpatient,0,0,0
+ENC-004465,PAT-04465,allergy & immunology,emergency,0,0.23,0
+ENC-006236,PAT-06236,allergy & immunology,inpatient,6,3.78,1
+ENC-005511,PAT-05511,urgent care,outpatient,0,0,0
+ENC-002040,PAT-02040,pulmonology,outpatient,0,0,0
+ENC-006695,PAT-06695,pulmonology,emergency,0,0.27,0
+ENC-004364,PAT-04364,pulmonology,outpatient,0,0.01,0
+ENC-007777,PAT-04818,emergency medicine,outpatient,0,0,0
+ENC-010248,PAT-04611,internal medicine,outpatient,0,0.02,0
+ENC-007939,PAT-02019,allergy & immunology,outpatient,0,0,0
+ENC-002532,PAT-02532,allergy & immunology,inpatient,0,0.52,0
+ENC-007438,PAT-07438,internal medicine,outpatient,0,0,0
+ENC-001001,PAT-01001,urgent care,outpatient,0,0,0
+ENC-007206,PAT-07206,allergy & immunology,inpatient,1,3.27,1
+ENC-003956,PAT-03956,allergy & immunology,outpatient,0,0,0
+ENC-004460,PAT-04460,dermatology,outpatient,0,0,0
+ENC-006039,PAT-06039,allergy & immunology,outpatient,0,0.03,0
+ENC-004854,PAT-04854,internal medicine,outpatient,0,0,0
+ENC-006598,PAT-06598,emergency medicine,outpatient,0,0.03,0
+ENC-007788,PAT-02512,dermatology,outpatient,0,0,0
+ENC-010586,PAT-05425,urgent care,outpatient,0,0,0
+ENC-005963,PAT-05963,pulmonology,emergency,1,0.21,0
+ENC-003647,PAT-03647,urgent care,outpatient,0,0,0
+ENC-010127,PAT-03109,ophthalmology,outpatient,0,0,0
+ENC-007434,PAT-07434,emergency medicine,emergency,0,0.2,0
+ENC-002765,PAT-02765,pediatrics,outpatient,0,0,0
+ENC-005606,PAT-05606,internal medicine,outpatient,0,0.02,0
+ENC-009185,PAT-01339,emergency medicine,outpatient,0,0.02,0
+ENC-004055,PAT-04055,emergency medicine,outpatient,0,0,0
+ENC-000300,PAT-00300,allergy & immunology,outpatient,0,0,0
+ENC-001047,PAT-01047,emergency medicine,outpatient,0,0.01,0
+ENC-006242,PAT-06242,allergy & immunology,inpatient,4,3.44,1
+ENC-000038,PAT-00038,urgent care,outpatient,0,0,0
+ENC-002604,PAT-02604,emergency medicine,outpatient,0,0.03,0
+ENC-000278,PAT-00278,allergy & immunology,outpatient,0,0,0
+ENC-004985,PAT-04985,pediatrics,outpatient,0,0,0
+ENC-008814,PAT-05076,allergy & immunology,emergency,0,0.28,0
+ENC-009035,PAT-06752,allergy & immunology,outpatient,0,0,0
+ENC-002835,PAT-02835,ophthalmology,outpatient,0,0,0
+ENC-005456,PAT-05456,pulmonology,emergency,0,0.23,0
+ENC-007658,PAT-06612,pediatrics,outpatient,0,0,0
+ENC-009269,PAT-02160,urgent care,outpatient,0,0,0
+ENC-001685,PAT-01685,dermatology,outpatient,0,0.01,0
+ENC-006252,PAT-06252,internal medicine,outpatient,0,0.02,0
+ENC-011997,PAT-01834,pulmonology,outpatient,0,0,0
+ENC-006632,PAT-06632,allergy & immunology,outpatient,0,0,0
+ENC-005186,PAT-05186,emergency medicine,outpatient,0,0.01,0
+ENC-006018,PAT-06018,allergy & immunology,inpatient,2,2.55,1
+ENC-007352,PAT-07352,allergy & immunology,emergency,0,0.44,0
+ENC-008491,PAT-07462,allergy & immunology,outpatient,0,0.05,0
+ENC-010479,PAT-05031,pulmonology,outpatient,0,0.01,0
+ENC-002851,PAT-02851,pulmonology,outpatient,0,0,0
+ENC-002515,PAT-02515,emergency medicine,emergency,0,0.23,0
+ENC-001631,PAT-01631,emergency medicine,emergency,0,0.29,0
+ENC-003572,PAT-03572,allergy & immunology,outpatient,0,0,0
+ENC-002540,PAT-02540,allergy & immunology,inpatient,0,2.01,1
+ENC-001229,PAT-01229,allergy & immunology,outpatient,0,0.01,0
+ENC-006083,PAT-06083,allergy & immunology,outpatient,0,0.01,0
+ENC-005395,PAT-05395,urgent care,outpatient,0,0,0
+ENC-005093,PAT-05093,pulmonology,outpatient,0,0.02,0
+ENC-000404,PAT-00404,emergency medicine,emergency,0,0.19,0
+ENC-009567,PAT-07062,dermatology,outpatient,0,0,0
+ENC-003113,PAT-03113,allergy & immunology,emergency,1,0.31,0
+ENC-009001,PAT-03086,emergency medicine,emergency,0,0.07,0
+ENC-007333,PAT-07333,pediatrics,outpatient,0,0,0
+ENC-004126,PAT-04126,dermatology,outpatient,0,0.14,0
+ENC-007780,PAT-01920,allergy & immunology,outpatient,0,0.06,0
+ENC-004313,PAT-04313,emergency medicine,emergency,1,0.39,0
+ENC-002521,PAT-02521,pediatrics,outpatient,0,0,0
+ENC-008199,PAT-95792,dermatology,outpatient,0,0,0
+ENC-002451,PAT-02451,allergy & immunology,outpatient,0,0,0
+ENC-007147,PAT-07147,emergency medicine,outpatient,0,0.01,0
+ENC-003979,PAT-03979,pulmonology,emergency,0,0.14,0
+ENC-010397,PAT-01456,pediatrics,emergency,0,0.23,0
+ENC-005919,PAT-05919,allergy & immunology,outpatient,0,0,0
+ENC-006351,PAT-06351,pulmonology,outpatient,0,0,0
+ENC-002985,PAT-02985,internal medicine,outpatient,0,0.02,0
+ENC-009767,PAT-06985,pediatrics,outpatient,0,0,0
+ENC-005968,PAT-05968,pulmonology,outpatient,0,0.01,0
+ENC-000329,PAT-00329,pulmonology,outpatient,0,0,0
+ENC-011630,PAT-03103,allergy & immunology,emergency,0,0.2,0
+ENC-001172,PAT-01172,emergency medicine,outpatient,0,0.03,0
+ENC-008737,PAT-03090,dermatology,outpatient,0,0.01,0
+ENC-004331,PAT-04331,dermatology,outpatient,0,0,0
+ENC-002960,PAT-02960,ophthalmology,inpatient,0,1.18,0
+ENC-002998,PAT-02998,pulmonology,inpatient,0,0.52,0
+ENC-010437,PAT-03292,internal medicine,outpatient,0,0,0
+ENC-001836,PAT-01836,allergy & immunology,emergency,1,0.42,0
+ENC-003140,PAT-03140,dermatology,outpatient,0,0.02,0
+ENC-010026,PAT-04679,allergy & immunology,outpatient,0,0.01,0
+ENC-010945,PAT-03950,pulmonology,outpatient,0,0,0
+ENC-007507,PAT-07507,dermatology,outpatient,0,0.15,0
+ENC-007510,PAT-07510,urgent care,outpatient,0,0,0
+ENC-007465,PAT-07465,dermatology,outpatient,0,0,0
+ENC-010730,PAT-98549,pulmonology,emergency,0,0.24,0
+ENC-012023,PAT-01803,pediatrics,outpatient,0,0,0
+ENC-008357,PAT-07352,urgent care,outpatient,0,0.03,0
+ENC-006003,PAT-06003,urgent care,emergency,0,0.19,0
+ENC-005770,PAT-05770,urgent care,outpatient,0,0,0
+ENC-001089,PAT-01089,emergency medicine,outpatient,0,0,0
+ENC-009323,PAT-03990,allergy & immunology,outpatient,0,0,0
+ENC-011491,PAT-04312,emergency medicine,emergency,1,0.28,0
+ENC-007835,PAT-02851,emergency medicine,outpatient,0,0,0
+ENC-004678,PAT-04678,emergency medicine,emergency,1,0.28,0
+ENC-010531,PAT-02894,internal medicine,inpatient,0,1.93,1
+ENC-010532,PAT-01580,internal medicine,outpatient,0,0,0
+ENC-003839,PAT-03839,pediatrics,emergency,0,0.23,0
+ENC-008111,PAT-02074,allergy & immunology,outpatient,0,0,0
+ENC-003516,PAT-03516,allergy & immunology,outpatient,0,0,0
+ENC-005282,PAT-05282,allergy & immunology,outpatient,0,0,0
+ENC-011632,PAT-06808,internal medicine,outpatient,0,0.07,0
+ENC-012190,PAT-01799,allergy & immunology,outpatient,0,0,0
+ENC-006402,PAT-06402,allergy & immunology,outpatient,0,0,0
+ENC-007460,PAT-07460,emergency medicine,outpatient,0,0.03,0
+ENC-005602,PAT-05602,allergy & immunology,emergency,0,0.28,0
+ENC-008904,PAT-01217,internal medicine,outpatient,0,0,0
+ENC-002285,PAT-02285,urgent care,emergency,1,0.23,0
+ENC-009186,PAT-03698,internal medicine,outpatient,0,0,0
+ENC-001279,PAT-01279,allergy & immunology,outpatient,0,0,0
+ENC-002090,PAT-02090,internal medicine,outpatient,0,0.05,0
+ENC-005128,PAT-05128,allergy & immunology,outpatient,0,0,0
+ENC-004590,PAT-04590,emergency medicine,emergency,1,0.25,0
+ENC-001952,PAT-01952,emergency medicine,emergency,0,0.3,0
+ENC-008107,PAT-04407,ophthalmology,outpatient,0,0,0
+ENC-001007,PAT-01007,allergy & immunology,outpatient,0,0.03,0
+ENC-009580,PAT-02773,pediatrics,outpatient,0,0.02,0
+ENC-003195,PAT-03195,pediatrics,outpatient,0,0.01,0
+ENC-007064,PAT-07064,emergency medicine,emergency,0,0.16,0
+ENC-011020,PAT-00545,pediatrics,outpatient,0,0,0
+ENC-011135,PAT-06856,allergy & immunology,emergency,1,0.18,0
+ENC-011770,PAT-02734,pulmonology,outpatient,1,0.01,0
+ENC-006464,PAT-06464,allergy & immunology,inpatient,6,3.34,1
+ENC-007977,PAT-00400,emergency medicine,emergency,0,0.21,0
+ENC-006229,PAT-06229,allergy & immunology,outpatient,0,0,0
+ENC-011162,PAT-07089,allergy & immunology,outpatient,0,0.02,0
+ENC-009758,PAT-95112,allergy & immunology,outpatient,0,0.01,0
+ENC-008272,PAT-00062,urgent care,outpatient,0,0,0
+ENC-007231,PAT-07231,dermatology,outpatient,0,0.02,0
+ENC-005916,PAT-05916,pulmonology,outpatient,0,0.05,0
+ENC-007387,PAT-07387,allergy & immunology,inpatient,0,0,0
+ENC-000628,PAT-00628,internal medicine,outpatient,0,0,0
+ENC-007665,PAT-03114,dermatology,outpatient,0,0.09,0
+ENC-006355,PAT-06355,urgent care,emergency,1,0.2,0
+ENC-000781,PAT-00781,allergy & immunology,outpatient,0,0,0
+ENC-003532,PAT-03532,pulmonology,outpatient,0,0.02,0
+ENC-008826,PAT-00082,allergy & immunology,outpatient,0,0.01,0
+ENC-008077,PAT-03810,emergency medicine,emergency,1,0.17,0
+ENC-007783,PAT-04414,emergency medicine,outpatient,0,0,0
+ENC-007781,PAT-00503,allergy & immunology,outpatient,0,0,0
+ENC-007287,PAT-07287,internal medicine,inpatient,1,2.75,1
+ENC-008728,PAT-00098,internal medicine,outpatient,0,0,0
+ENC-001599,PAT-01599,urgent care,outpatient,0,0,0
+ENC-010812,PAT-02052,emergency medicine,emergency,0,0.12,0
+ENC-002459,PAT-02459,allergy & immunology,inpatient,0,3.03,1
+ENC-008768,PAT-00946,emergency medicine,outpatient,0,0.09,0
+ENC-007066,PAT-07066,allergy & immunology,outpatient,0,0,0
+ENC-009096,PAT-06204,internal medicine,outpatient,0,0,0
+ENC-003905,PAT-03905,dermatology,outpatient,0,0.12,0
+ENC-010598,PAT-03584,internal medicine,outpatient,0,0.03,0
+ENC-009935,PAT-00821,allergy & immunology,outpatient,0,0,0
+ENC-006522,PAT-06522,allergy & immunology,outpatient,0,0,0
+ENC-003180,PAT-03180,allergy & immunology,outpatient,0,0,0
+ENC-004060,PAT-04060,internal medicine,outpatient,0,0,0
+ENC-009717,PAT-03964,allergy & immunology,inpatient,0,0,0
+ENC-009271,PAT-02323,allergy & immunology,outpatient,0,0,0
+ENC-008785,PAT-04291,emergency medicine,emergency,0,0.05,0
+ENC-007370,PAT-07370,internal medicine,outpatient,0,0.11,0
+ENC-011192,PAT-01873,allergy & immunology,outpatient,0,0.02,0
+ENC-005031,PAT-05031,emergency medicine,outpatient,0,0,0
+ENC-004815,PAT-04815,allergy & immunology,outpatient,0,0,0
+ENC-011429,PAT-04533,emergency medicine,outpatient,0,0,0
+ENC-002413,PAT-02413,urgent care,outpatient,0,0.04,0
+ENC-009674,PAT-06282,allergy & immunology,outpatient,0,0,0
+ENC-006955,PAT-06955,emergency medicine,emergency,0,0.31,0
+ENC-004596,PAT-04596,allergy & immunology,outpatient,0,0,0
+ENC-011600,PAT-07314,pulmonology,emergency,0,0.2,0
+ENC-000183,PAT-00183,internal medicine,outpatient,0,0,0
+ENC-010541,PAT-00545,allergy & immunology,emergency,0,0.31,1
+ENC-005972,PAT-05972,allergy & immunology,outpatient,0,0.01,0
+ENC-011977,PAT-04394,pulmonology,outpatient,0,0,0
+ENC-005305,PAT-05305,pulmonology,emergency,1,0.24,0
+ENC-003017,PAT-03017,allergy & immunology,outpatient,0,0.03,0
+ENC-011203,PAT-03439,dermatology,outpatient,0,0,0
+ENC-005416,PAT-05416,allergy & immunology,outpatient,0,0.02,0
+ENC-003037,PAT-00183,allergy & immunology,outpatient,0,0,0
+ENC-000342,PAT-00342,allergy & immunology,outpatient,0,0.02,0
+ENC-005462,PAT-05462,allergy & immunology,outpatient,0,0,0
+ENC-008721,PAT-05837,emergency medicine,outpatient,0,0.04,0
+ENC-007269,PAT-07269,pulmonology,outpatient,0,0.01,0
+ENC-000545,PAT-00545,emergency medicine,outpatient,0,0.01,0
+ENC-001115,PAT-01115,emergency medicine,emergency,0,0.38,0
+ENC-000757,PAT-00757,emergency medicine,inpatient,0,0.85,0
+ENC-002114,PAT-02114,internal medicine,outpatient,0,0,0
+ENC-001033,PAT-01033,allergy & immunology,outpatient,0,0.05,0
+ENC-003775,PAT-03775,internal medicine,inpatient,2,3.6,1
+ENC-005843,PAT-05843,dermatology,outpatient,0,0,0
+ENC-002389,PAT-02389,pediatrics,outpatient,0,0,0
+ENC-001749,PAT-01749,emergency medicine,emergency,0,0.4,0
+ENC-005847,PAT-05847,emergency medicine,emergency,0,0.19,0
+ENC-002753,PAT-02753,allergy & immunology,outpatient,0,0,0
+ENC-007473,PAT-07473,internal medicine,outpatient,0,0.02,0
+ENC-009368,PAT-05198,pediatrics,outpatient,0,0.01,0
+ENC-010132,PAT-02363,pulmonology,outpatient,0,0,0
+ENC-010705,PAT-02854,allergy & immunology,outpatient,0,0,0
+ENC-002230,PAT-02230,emergency medicine,outpatient,0,0.01,0
+ENC-001029,PAT-01029,allergy & immunology,outpatient,0,0,0
+ENC-003404,PAT-03404,allergy & immunology,outpatient,0,0.04,0
+ENC-001157,PAT-01157,internal medicine,outpatient,0,0.02,0
+ENC-002502,PAT-02502,pediatrics,outpatient,0,0,0
+ENC-010350,PAT-03277,allergy & immunology,outpatient,0,0.01,0
+ENC-006848,PAT-06848,pulmonology,emergency,0,0.23,0
+ENC-001218,PAT-01218,allergy & immunology,outpatient,0,0,0
+ENC-001597,PAT-01597,allergy & immunology,outpatient,0,0,0
+ENC-000241,PAT-00241,urgent care,outpatient,0,0,0
+ENC-008603,PAT-01150,allergy & immunology,emergency,0,0.25,0
+ENC-007922,PAT-06039,emergency medicine,emergency,0,0.19,0
+ENC-009083,PAT-06359,allergy & immunology,outpatient,0,0.01,0
+ENC-000597,PAT-00597,urgent care,outpatient,0,0,0
+ENC-003002,PAT-03002,pulmonology,outpatient,0,0.03,0
+ENC-003483,PAT-03483,emergency medicine,emergency,0,0.31,0
+ENC-006515,PAT-06515,allergy & immunology,outpatient,0,0,0
+ENC-002270,PAT-02270,allergy & immunology,emergency,1,0.2,0
+ENC-006410,PAT-06410,internal medicine,outpatient,0,0,0
+ENC-003949,PAT-03949,urgent care,inpatient,0,2.44,1
+ENC-003186,PAT-03186,allergy & immunology,outpatient,0,0,0
+ENC-005828,PAT-05828,allergy & immunology,inpatient,5,3.16,1
+ENC-000250,PAT-00250,allergy & immunology,outpatient,0,0,0
+ENC-009030,PAT-02412,emergency medicine,emergency,0,0.31,0
+ENC-009584,PAT-01634,internal medicine,emergency,0,0.23,0
+ENC-006916,PAT-06916,internal medicine,emergency,0,0.62,0
+ENC-001412,PAT-01412,dermatology,emergency,0,0.07,0
+ENC-000141,PAT-00141,allergy & immunology,outpatient,0,0,0
+ENC-011061,PAT-03793,dermatology,outpatient,0,0,0
+ENC-004832,PAT-04832,emergency medicine,emergency,0,0.19,0
+ENC-007406,PAT-07406,urgent care,outpatient,0,0,0
+ENC-001015,PAT-01015,allergy & immunology,outpatient,0,0,0
+ENC-006840,PAT-06840,allergy & immunology,outpatient,0,0,0
+ENC-008672,PAT-02080,emergency medicine,emergency,1,0.18,0
+ENC-001168,PAT-01168,allergy & immunology,outpatient,0,0.02,0
+ENC-005418,PAT-05418,allergy & immunology,outpatient,0,0,0
+ENC-002676,PAT-02676,allergy & immunology,outpatient,0,0,0
+ENC-003277,PAT-03277,emergency medicine,emergency,0,0.26,0
+ENC-002677,PAT-02677,urgent care,outpatient,0,0,0
+ENC-010806,PAT-07301,pulmonology,outpatient,0,0.05,0
+ENC-004342,PAT-04342,dermatology,outpatient,0,0.01,0
+ENC-012015,PAT-01352,allergy & immunology,outpatient,0,0,0
+ENC-011573,PAT-05792,allergy & immunology,outpatient,0,0,0
+ENC-009955,PAT-04407,allergy & immunology,inpatient,3,2.27,1
+ENC-002187,PAT-02187,pediatrics,outpatient,0,0.01,0
+ENC-002583,PAT-02583,emergency medicine,emergency,0,0.25,0
+ENC-000510,PAT-00510,emergency medicine,outpatient,0,0.03,0
+ENC-008511,PAT-00062,allergy & immunology,outpatient,0,0.02,0
+ENC-008740,PAT-07343,allergy & immunology,outpatient,0,0,0
+ENC-003260,PAT-03260,dermatology,outpatient,0,0.02,0
+ENC-005709,PAT-05709,pulmonology,emergency,0,0.31,0
+ENC-006690,PAT-06690,allergy & immunology,outpatient,0,0,0
+ENC-010523,PAT-07275,pediatrics,outpatient,0,0,0
+ENC-003779,PAT-03779,pulmonology,inpatient,3,3.17,1
+ENC-001509,PAT-01509,emergency medicine,outpatient,0,0.05,0
+ENC-005928,PAT-05928,emergency medicine,emergency,0,0.11,0
+ENC-006019,PAT-06019,emergency medicine,emergency,1,0.22,0
+ENC-007890,PAT-05993,urgent care,emergency,0,0.24,0
+ENC-001911,PAT-01911,emergency medicine,emergency,0,0.22,0
+ENC-011052,PAT-04866,dermatology,outpatient,0,0,0
+ENC-002080,PAT-02080,allergy & immunology,outpatient,0,0,0
+ENC-009423,PAT-02677,internal medicine,emergency,1,0.19,0
+ENC-004195,PAT-04195,urgent care,emergency,1,0.25,0
+ENC-011147,PAT-01851,allergy & immunology,outpatient,0,0,0
+ENC-010454,PAT-01977,pulmonology,outpatient,0,0.01,0
+ENC-001521,PAT-01521,emergency medicine,emergency,0,0.21,0
+ENC-002248,PAT-99302,allergy & immunology,outpatient,0,0,0
+ENC-001612,PAT-01612,ophthalmology,outpatient,0,0,0
+ENC-011206,PAT-06200,allergy & immunology,outpatient,0,0.01,0
+ENC-006969,PAT-06969,pediatrics,outpatient,0,0,0
+ENC-007322,PAT-07322,dermatology,inpatient,4,2.98,1
+ENC-006779,PAT-06779,pulmonology,outpatient,0,0,0
+ENC-008027,PAT-07281,allergy & immunology,outpatient,0,0,0
+ENC-000096,PAT-00096,allergy & immunology,outpatient,0,0,0
+ENC-001149,PAT-01149,emergency medicine,inpatient,5,3.1,1
+ENC-011331,PAT-03910,allergy & immunology,outpatient,0,0.02,0
+ENC-001014,PAT-01014,allergy & immunology,outpatient,0,0,0
+ENC-002077,PAT-02077,emergency medicine,inpatient,0,0.16,0
+ENC-003138,PAT-03138,dermatology,outpatient,0,0,0
+ENC-003588,PAT-03588,allergy & immunology,emergency,0,0.16,0
+ENC-011663,PAT-03016,pediatrics,outpatient,0,0.04,0
+ENC-011350,PAT-02062,emergency medicine,emergency,0,0.27,0
+ENC-009433,PAT-06689,allergy & immunology,outpatient,0,0,0
+ENC-006274,PAT-06274,internal medicine,outpatient,0,0,0
+ENC-002063,PAT-02063,pediatrics,outpatient,0,0.03,0
+ENC-002441,PAT-02441,internal medicine,outpatient,0,0,0
+ENC-009275,PAT-02849,allergy & immunology,emergency,0,0.18,0
+ENC-008436,PAT-02039,pulmonology,outpatient,0,0.1,0
+ENC-005892,PAT-05892,emergency medicine,emergency,0,0.27,0
+ENC-010148,PAT-05060,allergy & immunology,inpatient,0,0,0
+ENC-003441,PAT-03441,emergency medicine,emergency,0,0.11,0
+ENC-011921,PAT-02453,allergy & immunology,inpatient,3,2.23,1
+ENC-007691,PAT-03301,emergency medicine,emergency,0,0.22,0
+ENC-006496,PAT-06496,urgent care,outpatient,0,0.04,0
+ENC-010474,PAT-07378,pulmonology,outpatient,0,0,0
+ENC-006640,PAT-06640,emergency medicine,inpatient,6,3.6,1
+ENC-011436,PAT-04665,allergy & immunology,outpatient,0,0.01,0
+ENC-000378,PAT-00378,allergy & immunology,emergency,0,0.32,0
+ENC-003362,PAT-03362,internal medicine,inpatient,2,4.03,1
+ENC-001688,PAT-01688,emergency medicine,outpatient,0,0.01,0
+ENC-008799,PAT-01670,urgent care,emergency,1,0.21,0
+ENC-005878,PAT-05878,emergency medicine,emergency,0,0.25,0
+ENC-007502,PAT-07502,allergy & immunology,outpatient,0,0,0
+ENC-006333,PAT-06333,allergy & immunology,outpatient,0,0,0
+ENC-006499,PAT-06499,dermatology,emergency,1,0.27,0
+ENC-004232,PAT-04232,allergy & immunology,emergency,0,0.23,0
+ENC-010911,PAT-06953,allergy & immunology,outpatient,0,0.01,0
+ENC-005301,PAT-05301,allergy & immunology,outpatient,0,0,0
+ENC-011799,PAT-03906,emergency medicine,emergency,0,0.27,0
+ENC-001055,PAT-01055,emergency medicine,emergency,0,0.26,0
+ENC-004327,PAT-04327,allergy & immunology,outpatient,0,0.01,0
+ENC-007301,PAT-07301,emergency medicine,emergency,0,0.24,0
+ENC-006070,PAT-06070,pulmonology,emergency,1,0.21,0
+ENC-009823,PAT-07171,allergy & immunology,outpatient,0,0,0
+ENC-007481,PAT-07481,emergency medicine,emergency,0,0.19,0
+ENC-008831,PAT-01535,allergy & immunology,outpatient,0,0,0
+ENC-001252,PAT-01252,allergy & immunology,inpatient,3,3.74,1
+ENC-010441,PAT-02604,urgent care,inpatient,0,1.09,0
+ENC-011994,PAT-01061,allergy & immunology,outpatient,0,0,0
+ENC-003039,PAT-03039,pulmonology,outpatient,0,0,0
+ENC-001645,PAT-01645,emergency medicine,outpatient,0,0,0
+ENC-002525,PAT-02525,allergy & immunology,outpatient,0,0,0
+ENC-006426,PAT-06426,internal medicine,outpatient,0,0.01,0
+ENC-000146,PAT-00146,allergy & immunology,outpatient,0,0.06,0
+ENC-005871,PAT-05871,allergy & immunology,outpatient,0,0,0
+ENC-006634,PAT-06634,emergency medicine,emergency,0,0.36,0
+ENC-009797,PAT-03122,allergy & immunology,outpatient,0,0,0
+ENC-006604,PAT-06604,allergy & immunology,inpatient,3,3.31,1
+ENC-005941,PAT-05941,pediatrics,outpatient,0,0,0
+ENC-004552,PAT-04552,dermatology,outpatient,0,0,0
+ENC-002744,PAT-02744,internal medicine,outpatient,0,0.01,0
+ENC-004914,PAT-04914,urgent care,outpatient,0,0,0
+ENC-007007,PAT-07007,pulmonology,outpatient,0,0,0
+ENC-001174,PAT-01174,emergency medicine,emergency,0,0.3,0
+ENC-010463,PAT-04651,dermatology,outpatient,0,0.06,0
+ENC-005221,PAT-05221,emergency medicine,emergency,0,0.18,0
+ENC-003604,PAT-03604,internal medicine,outpatient,0,0,0
+ENC-001327,PAT-01327,allergy & immunology,outpatient,0,0,0
+ENC-004004,PAT-04004,emergency medicine,emergency,0,0.28,0
+ENC-003090,PAT-03090,urgent care,outpatient,0,0,0
+ENC-007574,PAT-07574,urgent care,outpatient,0,0,0
+ENC-004686,PAT-04686,pulmonology,outpatient,0,0.01,0
+ENC-002246,PAT-02246,pediatrics,outpatient,0,0.04,0
+ENC-008577,PAT-05712,pulmonology,outpatient,0,0,0
+ENC-005570,PAT-05570,dermatology,outpatient,0,0,0
+ENC-007303,PAT-07303,pediatrics,outpatient,0,0,0
+ENC-001100,PAT-01100,allergy & immunology,outpatient,0,0,0
+ENC-003151,PAT-03151,pediatrics,outpatient,0,0,0
+ENC-008096,PAT-03742,allergy & immunology,outpatient,0,0,0
+ENC-000235,PAT-00235,urgent care,outpatient,0,0,0
+ENC-004214,PAT-04214,emergency medicine,outpatient,0,0,0
+ENC-000978,PAT-00978,emergency medicine,outpatient,0,0,0
+ENC-001345,PAT-01345,urgent care,outpatient,0,0,0
+ENC-010853,PAT-00726,dermatology,outpatient,0,0.07,0
+ENC-006336,PAT-06336,allergy & immunology,outpatient,0,0,0
+ENC-009141,PAT-07116,urgent care,outpatient,0,0,0
+ENC-007919,PAT-04840,allergy & immunology,outpatient,0,0,0
+ENC-005204,PAT-05204,internal medicine,outpatient,0,0,0
+ENC-011136,PAT-98915,allergy & immunology,outpatient,0,0,0
+ENC-010217,PAT-01052,urgent care,outpatient,0,0.01,0
+ENC-008446,PAT-03855,dermatology,outpatient,0,0.02,0
+ENC-003400,PAT-96243,pulmonology,outpatient,0,0.01,0
+ENC-005242,PAT-05242,emergency medicine,emergency,0,0.19,0
+ENC-000047,PAT-00047,allergy & immunology,emergency,1,0.17,0
+ENC-006908,PAT-06908,urgent care,outpatient,0,0.03,0
+ENC-002770,PAT-02770,allergy & immunology,emergency,0,0.18,0
+ENC-006303,PAT-06303,internal medicine,outpatient,0,0,0
+ENC-002372,PAT-02372,emergency medicine,outpatient,0,0,0
+ENC-008694,PAT-00738,allergy & immunology,inpatient,5,3.7,1
+ENC-003909,PAT-03909,allergy & immunology,outpatient,0,0,0
+ENC-011296,PAT-06264,ophthalmology,outpatient,0,0.02,0
+ENC-002216,PAT-02216,dermatology,emergency,0,0.19,0
+ENC-008012,PAT-03775,allergy & immunology,outpatient,0,0,0
+ENC-002991,PAT-02991,emergency medicine,emergency,0,0.2,0
+ENC-011377,PAT-07274,emergency medicine,emergency,0,0.25,0
+ENC-005015,PAT-05015,ophthalmology,outpatient,0,0,0
+ENC-011631,PAT-06788,emergency medicine,inpatient,6,4.15,1
+ENC-005348,PAT-05348,allergy & immunology,outpatient,0,0,0
+ENC-000302,PAT-00302,urgent care,outpatient,1,0.07,0
+ENC-005521,PAT-05521,emergency medicine,emergency,1,0.27,0
+ENC-000838,PAT-00838,allergy & immunology,outpatient,0,0.04,0
+ENC-005872,PAT-05872,pulmonology,emergency,0,0.3,0
+ENC-006259,PAT-06259,allergy & immunology,outpatient,0,0,0
+ENC-011914,PAT-05091,allergy & immunology,emergency,0,0.27,0
+ENC-000587,PAT-00587,emergency medicine,emergency,1,0.21,0
+ENC-011209,PAT-02608,allergy & immunology,outpatient,0,0,0
+ENC-000107,PAT-00107,pulmonology,outpatient,0,0.02,0
+ENC-003136,PAT-03136,allergy & immunology,outpatient,0,0.05,0
+ENC-005167,PAT-05167,pediatrics,outpatient,0,0.01,0
+ENC-007956,PAT-06007,urgent care,outpatient,0,0,0
+ENC-003123,PAT-03123,allergy & immunology,outpatient,0,0,0
+ENC-005234,PAT-05234,internal medicine,outpatient,0,0.02,0
+ENC-002343,PAT-02343,internal medicine,outpatient,0,0,0
+ENC-009311,PAT-04982,emergency medicine,emergency,0,0.25,0
+ENC-005837,PAT-05837,allergy & immunology,outpatient,0,0.03,0
+ENC-009660,PAT-00613,emergency medicine,emergency,0,0.13,0
+ENC-002419,PAT-02419,ophthalmology,outpatient,0,0.01,0
+ENC-003855,PAT-03855,pulmonology,outpatient,0,0,0
+ENC-002976,PAT-02976,allergy & immunology,outpatient,0,0.01,0
+ENC-001395,PAT-01395,emergency medicine,outpatient,0,0.04,0
+ENC-011097,PAT-02337,internal medicine,outpatient,0,0,0
+ENC-010340,PAT-05386,pediatrics,outpatient,0,0,0
+ENC-010821,PAT-04576,internal medicine,emergency,0,0.23,0
+ENC-006948,PAT-06948,allergy & immunology,outpatient,0,0.04,0
+ENC-009982,PAT-01007,allergy & immunology,outpatient,0,0.01,0
+ENC-000328,PAT-00328,allergy & immunology,inpatient,3,3.7,1
+ENC-010266,PAT-01086,allergy & immunology,outpatient,0,0,0
+ENC-008007,PAT-06133,allergy & immunology,outpatient,0,0,0
+ENC-001419,PAT-01419,internal medicine,outpatient,0,0,0
+ENC-001996,PAT-03151,emergency medicine,emergency,1,0.23,0
+ENC-011396,PAT-00666,urgent care,emergency,0,0.23,0
+ENC-010059,PAT-00567,ophthalmology,outpatient,0,0,0
+ENC-002149,PAT-02149,emergency medicine,emergency,1,0.22,0
+ENC-011773,PAT-05569,allergy & immunology,outpatient,0,0,0
+ENC-007409,PAT-07409,dermatology,inpatient,4,3.04,1
+ENC-006339,PAT-06339,emergency medicine,emergency,1,0.28,0
+ENC-000331,PAT-00331,pulmonology,outpatient,0,0.07,0
+ENC-003273,PAT-03273,urgent care,outpatient,0,0,0
+ENC-009801,PAT-07178,emergency medicine,emergency,0,0.18,0
+ENC-002665,PAT-02665,urgent care,outpatient,0,0.01,0
+ENC-010094,PAT-02358,internal medicine,inpatient,3,4.08,1
+ENC-011900,PAT-01265,allergy & immunology,emergency,0,0.44,0
+ENC-004769,PAT-04769,pulmonology,outpatient,0,0,0
+ENC-007899,PAT-02992,allergy & immunology,outpatient,0,0.01,0
+ENC-004168,PAT-04168,emergency medicine,emergency,0,0.19,0
+ENC-009682,PAT-06341,emergency medicine,inpatient,3,3.81,1
+ENC-001182,PAT-01182,emergency medicine,outpatient,0,0,0
+ENC-010252,PAT-03957,ophthalmology,outpatient,0,0,0
+ENC-008149,PAT-03708,ophthalmology,outpatient,0,0,0
+ENC-011355,PAT-07105,allergy & immunology,outpatient,0,0,0
+ENC-005811,PAT-05811,allergy & immunology,outpatient,0,0,0
+ENC-011269,PAT-07561,emergency medicine,inpatient,6,3.02,1
+ENC-002208,PAT-02208,dermatology,outpatient,0,0.01,0
+ENC-000120,PAT-00120,dermatology,inpatient,0,1.02,0
+ENC-000005,PAT-00005,allergy & immunology,emergency,0,0.22,0
+ENC-007089,PAT-07089,allergy & immunology,outpatient,0,0.02,0
+ENC-009125,PAT-06499,urgent care,outpatient,0,0.03,0
+ENC-011399,PAT-00392,allergy & immunology,outpatient,0,0,0
+ENC-010084,PAT-06533,emergency medicine,outpatient,0,0.01,0
+ENC-010167,PAT-00451,internal medicine,outpatient,0,0,0
+ENC-008292,PAT-00467,pediatrics,outpatient,0,0.03,0
+ENC-005879,PAT-05879,internal medicine,outpatient,0,0,0
+ENC-000701,PAT-00701,allergy & immunology,outpatient,0,0,0
+ENC-009076,PAT-04243,pulmonology,outpatient,0,0,0
+ENC-005104,PAT-05104,urgent care,emergency,1,0.16,0
+ENC-001644,PAT-01644,allergy & immunology,inpatient,1,2.84,1
+ENC-009088,PAT-04168,emergency medicine,outpatient,0,0.09,0
+ENC-004586,PAT-04586,dermatology,outpatient,0,0,0
+ENC-011819,PAT-00004,dermatology,outpatient,0,0,0
+ENC-005091,PAT-05091,allergy & immunology,outpatient,0,0,0
+ENC-002715,PAT-02715,ophthalmology,outpatient,0,0,0
+ENC-000065,PAT-00065,pediatrics,outpatient,0,0,0
+ENC-010010,PAT-01909,emergency medicine,emergency,0,0.25,0
+ENC-005291,PAT-05291,emergency medicine,emergency,0,0,0
+ENC-008076,PAT-01441,allergy & immunology,emergency,1,0.38,0
+ENC-002215,PAT-02215,emergency medicine,emergency,0,0.22,0
+ENC-003486,PAT-03486,pulmonology,outpatient,0,0.02,0
+ENC-000475,PAT-00475,emergency medicine,emergency,0,0.44,0
+ENC-010808,PAT-03454,emergency medicine,emergency,1,0.26,0
+ENC-005371,PAT-05371,emergency medicine,outpatient,0,0,0
+ENC-005744,PAT-05744,emergency medicine,emergency,0,0,0
+ENC-007850,PAT-05973,internal medicine,outpatient,0,0,0
+ENC-010983,PAT-04334,pulmonology,emergency,0,0.21,0
+ENC-006384,PAT-06384,urgent care,outpatient,0,0.03,0
+ENC-011984,PAT-04613,pediatrics,outpatient,0,0,0
+ENC-001235,PAT-01235,internal medicine,outpatient,0,0,0
+ENC-007413,PAT-07413,pulmonology,emergency,0,0.19,0
+ENC-007229,PAT-07229,allergy & immunology,outpatient,0,0.03,0
+ENC-010045,PAT-03833,internal medicine,outpatient,0,0,0
+ENC-012149,PAT-04707,dermatology,outpatient,0,0,0
+ENC-004332,PAT-04332,allergy & immunology,outpatient,0,0,0
+ENC-000269,PAT-00269,emergency medicine,outpatient,0,0.05,0
+ENC-008147,PAT-05097,emergency medicine,emergency,0,0.32,0
+ENC-003147,PAT-03147,emergency medicine,emergency,0,0.24,0
+ENC-003491,PAT-03491,emergency medicine,outpatient,0,0,0
+ENC-007669,PAT-06274,ophthalmology,outpatient,0,0,0
+ENC-002629,PAT-02629,allergy & immunology,outpatient,0,0,0
+ENC-007664,PAT-06976,allergy & immunology,outpatient,0,0,0
+ENC-009392,PAT-06132,allergy & immunology,outpatient,0,0,0
+ENC-009531,PAT-03843,allergy & immunology,outpatient,0,0,0
+ENC-009608,PAT-05563,emergency medicine,outpatient,0,0,0
+ENC-006500,PAT-06500,allergy & immunology,outpatient,0,0,0
+ENC-002597,PAT-02597,internal medicine,outpatient,0,0.02,0
+ENC-010663,PAT-03198,emergency medicine,emergency,0,0.26,0
+ENC-004242,PAT-04242,urgent care,emergency,0,0.23,0
+ENC-002017,PAT-02017,emergency medicine,emergency,0,0.25,0
+ENC-010456,PAT-06920,allergy & immunology,emergency,1,0.35,0
+ENC-003531,PAT-03531,allergy & immunology,outpatient,0,0,0
+ENC-001732,PAT-01732,internal medicine,emergency,1,0.19,0
+ENC-009833,PAT-01943,allergy & immunology,outpatient,0,0,0
+ENC-011714,PAT-02685,allergy & immunology,outpatient,0,0,0
+ENC-007054,PAT-07054,allergy & immunology,outpatient,0,0.03,0
+ENC-011712,PAT-05320,emergency medicine,inpatient,1,3.77,1
+ENC-006405,PAT-06405,emergency medicine,emergency,0,0.21,0
+ENC-005271,PAT-05271,allergy & immunology,outpatient,0,0,0
+ENC-007681,PAT-06039,emergency medicine,outpatient,0,1,0
+ENC-009150,PAT-03073,emergency medicine,emergency,0,0.23,0
+ENC-000123,PAT-00123,internal medicine,outpatient,0,0,0
+ENC-000720,PAT-00720,emergency medicine,emergency,0,0.18,0
+ENC-001139,PAT-01139,dermatology,outpatient,0,0.07,0
+ENC-006612,PAT-06612,emergency medicine,outpatient,0,0.01,0
+ENC-002911,PAT-02911,pulmonology,outpatient,0,0.01,0
+ENC-000589,PAT-00589,emergency medicine,emergency,0,0.29,0
+ENC-008462,PAT-00510,allergy & immunology,inpatient,5,3.56,1
+ENC-008422,PAT-03783,allergy & immunology,outpatient,0,0,0
+ENC-007277,PAT-07277,pulmonology,outpatient,0,0,0
+ENC-007068,PAT-07068,urgent care,outpatient,0,0.04,0
+ENC-002544,PAT-02544,internal medicine,outpatient,0,0,0
+ENC-009666,PAT-01580,internal medicine,outpatient,0,0,0
+ENC-001713,PAT-01713,emergency medicine,outpatient,0,0,0
+ENC-001048,PAT-01048,allergy & immunology,outpatient,0,0,0
+ENC-010972,PAT-05854,allergy & immunology,emergency,1,0.19,0
+ENC-007395,PAT-07395,pulmonology,emergency,0,0.2,0
+ENC-002376,PAT-02376,emergency medicine,inpatient,4,3.93,1
+ENC-004396,PAT-04396,urgent care,outpatient,0,0,0
+ENC-009762,PAT-02739,pediatrics,outpatient,0,0,0
+ENC-003631,PAT-03631,allergy & immunology,inpatient,3,3,1
+ENC-006913,PAT-06913,urgent care,emergency,1,0.17,0
+ENC-008703,PAT-07236,allergy & immunology,outpatient,0,0.01,0
+ENC-005499,PAT-05499,internal medicine,emergency,0,0.27,0
+ENC-001043,PAT-01043,allergy & immunology,outpatient,0,0,0
+ENC-000637,PAT-00637,emergency medicine,outpatient,0,0,0
+ENC-000199,PAT-00199,internal medicine,outpatient,0,0.12,0
+ENC-000119,PAT-00119,ophthalmology,outpatient,0,0,0
+ENC-008520,PAT-03113,emergency medicine,emergency,1,0.18,0
+ENC-000400,PAT-00400,allergy & immunology,outpatient,0,0.01,0
+ENC-004703,PAT-04703,dermatology,outpatient,0,0.01,0
+ENC-006986,PAT-06986,allergy & immunology,outpatient,0,0,0
+ENC-000938,PAT-00938,urgent care,emergency,0,0.16,0
+ENC-011952,PAT-07596,allergy & immunology,outpatient,0,0.07,0
+ENC-004119,PAT-04119,emergency medicine,emergency,0,0.24,0
+ENC-000049,PAT-00049,allergy & immunology,outpatient,0,0,0
+ENC-002543,PAT-02543,allergy & immunology,emergency,0,0.46,0
+ENC-003950,PAT-03950,pulmonology,outpatient,0,0,0
+ENC-001456,PAT-01456,allergy & immunology,outpatient,0,0,0
+ENC-009699,PAT-03989,allergy & immunology,outpatient,0,0.01,0
+ENC-010146,PAT-05242,emergency medicine,outpatient,0,0.02,0
+ENC-007182,PAT-97763,dermatology,emergency,0,0.26,0
+ENC-008626,PAT-02254,allergy & immunology,outpatient,0,0.02,0
+ENC-009606,PAT-06285,pulmonology,outpatient,0,0.02,0
+ENC-002729,PAT-02729,allergy & immunology,outpatient,0,0,0
+ENC-008249,PAT-00137,urgent care,emergency,0,0.24,0
+ENC-011617,PAT-05649,pediatrics,outpatient,0,0,0
+ENC-001847,PAT-01847,allergy & immunology,outpatient,0,0,0
+ENC-008624,PAT-05151,dermatology,outpatient,0,0.12,0
+ENC-010296,PAT-06857,pediatrics,emergency,0,0.13,0
+ENC-007076,PAT-07076,dermatology,outpatient,0,0,0
+ENC-005030,PAT-05030,allergy & immunology,outpatient,0,0,0
+ENC-005334,PAT-05334,emergency medicine,outpatient,0,0,0
+ENC-000025,PAT-00025,allergy & immunology,outpatient,0,0.01,0
+ENC-010131,PAT-00347,emergency medicine,inpatient,2,3.71,1
+ENC-007529,PAT-07529,dermatology,outpatient,0,0.05,0
+ENC-006934,PAT-06934,allergy & immunology,outpatient,0,0.01,0
+ENC-010788,PAT-04343,dermatology,outpatient,0,0,0
+ENC-004407,PAT-04407,pulmonology,outpatient,0,0.01,0
+ENC-010953,PAT-03756,allergy & immunology,inpatient,5,3.56,1
+ENC-004005,PAT-04005,internal medicine,outpatient,0,0,0
+ENC-010046,PAT-04085,pulmonology,inpatient,5,3.65,1
+ENC-010140,PAT-05245,emergency medicine,emergency,1,0.39,0
+ENC-008870,PAT-00539,emergency medicine,outpatient,0,0,0
+ENC-001581,PAT-01581,dermatology,outpatient,0,0,0
+ENC-010923,PAT-06574,pulmonology,emergency,0,0.19,0
+ENC-008983,PAT-05335,dermatology,outpatient,0,0.02,0
+ENC-000554,PAT-00554,urgent care,emergency,0,0.25,0
+ENC-000443,PAT-00443,allergy & immunology,outpatient,0,0,0
+ENC-002791,PAT-02791,emergency medicine,outpatient,0,0.07,0
+ENC-000950,PAT-00950,internal medicine,outpatient,0,0,0
+ENC-011216,PAT-02421,pediatrics,outpatient,0,0,0
+ENC-007265,PAT-07265,dermatology,outpatient,0,0.01,0
+ENC-001876,PAT-01876,urgent care,outpatient,0,0,0
+ENC-003177,PAT-03177,urgent care,outpatient,0,0,0
+ENC-001070,PAT-01070,dermatology,outpatient,0,0.01,0
+ENC-002763,PAT-02763,allergy & immunology,outpatient,0,0.01,0
+ENC-010575,PAT-02988,allergy & immunology,outpatient,0,0,0
+ENC-007257,PAT-07257,emergency medicine,emergency,0,0.19,0
+ENC-007560,PAT-07560,emergency medicine,emergency,0,0.23,0
+ENC-003087,PAT-03087,allergy & immunology,emergency,0,0.34,0
+ENC-005810,PAT-05810,allergy & immunology,outpatient,0,0,0
+ENC-006731,PAT-06731,emergency medicine,emergency,0,0.39,0
